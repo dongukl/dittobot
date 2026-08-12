@@ -6,13 +6,19 @@ package_name = 'ditto_system'
 
 # 정적 리소스(.env, mobile_sam.pt, T_gripper2camera.npy)만 share에 설치한다.
 # skills/(녹화 데이터)는 계속 쌓이는 실행 데이터라 여기 안 넣는다 - 각 스크립트가
-# SKILLS_ROOT 절대경로(~/Desktop/Dittobot/ditto_ws/src/ditto_system/skills)로 직접 읽고 쓴다.
+# SKILLS_ROOT 절대경로로 직접 읽고 쓴다.
 # glob('resource/*')는 점(.)으로 시작하는 .env를 못 잡으므로(셸 글롭 방식) 명시한다.
 RESOURCE_FILES = [
-    'resource/.env',
     'resource/mobile_sam.pt',
     'resource/T_gripper2camera.npy',
+    'resource/.env.example',
 ]
+
+# .env는 비밀값이라 저장소에 없다(.env.example을 복사해서 만든다). 없을 때
+# data_files에 그대로 두면 "can't copy 'resource/.env'"로 빌드가 통째로 실패해서,
+# 키를 아직 안 넣은 사람은 빌드조차 못 한다. 있을 때만 설치 목록에 넣는다.
+if os.path.exists('resource/.env'):
+    RESOURCE_FILES.append('resource/.env')
 
 setup(
     name=package_name,
