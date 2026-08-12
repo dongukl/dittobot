@@ -1,0 +1,286 @@
+/* 셸 - 로고 / 상단바 / 좌측 레일 / 뷰 */
+
+.app {
+  display: grid;
+  grid-template-columns: var(--rail-w) 1fr;
+  grid-template-rows: var(--topbar-h) 1fr;
+  grid-template-areas:
+    "brand topbar"
+    "rail  view";
+  height: 100vh;
+  overflow: hidden;
+}
+
+.brand {
+  grid-area: brand;
+  background: var(--panel);
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0 32px;
+}
+.brand-icon { width: 36px; height: 36px; display: block; flex: none; }
+.brand-info { display: flex; flex-direction: column; }
+.brand-name { font-weight: 800; font-size: 16px; letter-spacing: -0.01em; line-height: 1.2; }
+.brand-sub { font-size: 10px; color: var(--ink-dim); text-transform: uppercase; font-family: var(--mono); letter-spacing: 0.05em; line-height: 1.2; }
+
+/* --- 상단바 --- */
+.topbar {
+  grid-area: topbar;
+  background: var(--bg);
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 0 32px;
+  min-width: 0;
+}
+
+.topbar-task { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
+.topbar-task-label { font-size: 11px; color: var(--ink-dim); }
+.topbar-task strong {
+  font-size: 18px;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 320px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-mid);
+  white-space: nowrap;
+}
+.chip .dot {
+  width: 10px; height: 10px; border-radius: 50%;
+  background: #4ade80;
+  flex: none;
+}
+.chip.is-busy .dot   { background: #f59e0b; }
+.chip.is-error .dot  { background: #ef4444; }
+
+.topbar-robot { font-size: 13px; color: var(--ink-mid); white-space: nowrap; }
+.topbar-spacer { flex: 1; }
+/* --- 상단바 그리퍼 개폐 --- */
+.gripper-ctl {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 10px 5px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-sm);
+  background: var(--panel);
+}
+.gripper-ctl-label {
+  font-size: 10px;
+  line-height: 1.25;
+  color: var(--ink-dim);
+  white-space: nowrap;
+  letter-spacing: .02em;
+}
+
+.grip-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 34px;
+  padding: 0 13px 0 11px;
+  border: 1px solid transparent;
+  border-radius: var(--r-sm);
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: color .16s ease, background .16s ease, border-color .16s ease,
+              box-shadow .16s ease, transform .12s ease;
+}
+.grip-btn:hover:not(:disabled) {
+  border-color: color-mix(in srgb, var(--primary) 28%, transparent);
+  background: var(--primary-soft);
+  color: var(--primary);
+  box-shadow: 0 2px 7px rgba(139, 92, 246, .12);
+}
+.grip-btn:active:not(:disabled) { transform: scale(.97); }
+.grip-btn:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+.grip-btn:disabled { opacity: .45; cursor: not-allowed; }
+.grip-btn.is-busy { opacity: .6; cursor: progress; }
+
+/* 다관절 그리퍼를 버튼 크기에 맞게 베이스·관절·핑거만 남겨 단순화했다. */
+.grip-icon {
+  width: 23px;
+  height: 22px;
+  flex: none;
+  display: block;
+  overflow: visible;
+  transition: transform .16s ease;
+}
+.grip-icon .grip-base,
+.grip-icon .grip-joint { fill: currentColor; }
+.grip-icon .grip-arm,
+.grip-icon .grip-pad {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.grip-icon .grip-pad { stroke-width: 3.2; }
+.grip-btn:hover:not(:disabled) .grip-icon { transform: translateY(-1px) scale(1.04); }
+
+.icon-btn {
+  width: 44px; height: 44px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--ink-mid);
+  font-size: 19px;
+  line-height: 1;
+}
+.icon-btn:hover { background: var(--panel-sub); color: var(--ink); }
+
+.stop-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 44px;
+  padding: 0 20px;
+  border: none;
+  border-radius: var(--r-sm);
+  background: var(--danger);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: .04em;
+  box-shadow: 0 2px 6px rgba(239, 68, 68, 0.3);
+}
+.stop-btn:hover { filter: brightness(1.06); transform: translateY(-1px); box-shadow: 0 4px 10px rgba(239, 68, 68, 0.4); }
+.stop-square { width: 12px; height: 12px; background: #fff; border-radius: 2px; }
+
+/* --- 좌측 레일 (사이드바) --- */
+.rail {
+  grid-area: rail;
+  background: var(--panel);
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  padding: 24px 20px;
+  gap: 8px;
+  position: relative;   /* rail-marker의 기준 */
+}
+
+/* 미끄러지는 선택 표시. 항목마다 배경을 켜고 끄면 화면이 툭툭 끊긴다. */
+.rail-marker {
+  position: absolute;
+  left: 20px; right: 20px; top: 0;
+  border-radius: var(--r-sm);
+  background: var(--primary-soft);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform .32s cubic-bezier(.34, 1.28, .64, 1),
+              height .32s cubic-bezier(.34, 1.28, .64, 1),
+              opacity .2s ease;
+}
+
+.rail-item {
+  position: relative;   /* 마커 위로 올라오게 */
+  z-index: 1;
+  border: none;
+  background: transparent;
+  padding: 16px 20px;
+  min-height: auto;
+  border-radius: var(--r-sm);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  color: var(--ink-mid);
+  font-size: 16px;
+  font-weight: 500;
+  text-align: left;
+  transition: color .2s ease, transform .12s cubic-bezier(.34, 1.4, .64, 1);
+  -webkit-tap-highlight-color: transparent;
+}
+.rail-item .rail-icon { display: none; }
+.rail-item .rail-label { word-break: keep-all; }
+.rail-item:hover { color: var(--ink); }
+/* 누르는 순간 살짝 들어가는 촉감 (터치 펜던트에서 눌린 게 보여야 한다) */
+.rail-item:active { transform: scale(.97); }
+.rail-item.is-active { color: var(--primary); font-weight: 700; }
+
+/* --- 화면 전환 --- */
+/* 기본 root 크로스페이드에 아주 짧은 밀림을 얹는다. 길면 조작이 굼떠 보인다. */
+::view-transition-old(root) { animation: screen-out .16s ease-in both; }
+::view-transition-new(root) { animation: screen-in  .26s cubic-bezier(.22, .9, .3, 1) both; }
+@keyframes screen-out { to   { opacity: 0; transform: translateY(-6px); } }
+@keyframes screen-in  { from { opacity: 0; transform: translateY(10px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .rail-marker { transition: none; }
+  ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
+}
+
+.rail-footer {
+  margin-top: auto;
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* --- 뷰 --- */
+.view {
+  grid-area: view;
+  overflow: auto;
+  padding: var(--pad-view);
+}
+
+.screen { display: flex; flex-direction: column; gap: var(--gap); min-height: 100%; }
+
+.screen-head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.screen-title { font-size: 24px; font-weight: 800; margin: 0; letter-spacing: -0.01em; }
+.screen-sub { color: var(--ink-dim); font-size: 14px; }
+.screen-head .spacer { flex: 1; }
+
+/* 화면별 컬럼 그리드 */
+.cols-2-1 { display: grid; grid-template-columns: minmax(0, 2fr) minmax(360px, 1fr); gap: var(--gap); align-items: start; }
+.cols-1-1 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap); align-items: start; }
+.cols-3   { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) minmax(0, 1fr); gap: var(--gap); align-items: start; }
+.cols-4   { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap); align-items: start; }
+
+/* --- Bento Grid --- */
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-auto-rows: minmax(180px, auto);
+  gap: var(--gap);
+}
+/* bento 행 안에서는 타일이 행 높이를 채운다 (다른 화면의 .cols-4는 start 유지) */
+.bento-grid > .cols-4 { align-items: stretch; }
+
+/* 12칸 전부 정의해 둔다. 없는 칸(span-3 등)을 쓰면 조용히 1칸으로 찌그러진다 */
+.bento-span-2  { grid-column: span 2; }
+.bento-span-3  { grid-column: span 3; }
+.bento-span-4  { grid-column: span 4; }
+.bento-span-5  { grid-column: span 5; }
+.bento-span-6  { grid-column: span 6; }
+.bento-span-7  { grid-column: span 7; }
+.bento-span-8  { grid-column: span 8; }
+.bento-span-9  { grid-column: span 9; }
+.bento-span-10 { grid-column: span 10; }
+.bento-span-12 { grid-column: span 12; }
+.bento-row-span-2 { grid-row: span 2; }

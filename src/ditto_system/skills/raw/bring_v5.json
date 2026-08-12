@@ -1,0 +1,8031 @@
+{
+  "format": "dittobot_demo_v2",
+  "metadata": {
+    "name": "bring_v5",
+    "task": "bring",
+    "tool": "brush",
+    "target": "huma"
+  },
+  "sampling": {
+    "camera_fps": 30,
+    "effective_pose_fps": 30.03
+  },
+  "quality": {
+    "total_camera_frames": 200,
+    "valid_pose_frames": 200,
+    "tracking_valid_ratio": 1.0,
+    "duration_sec": 7.239,
+    "effective_pose_fps": 30.03,
+    "max_position_jump_mm": 72.96,
+    "max_orientation_jump_deg": 110.16,
+    "mean_rigid_fit_rmse_mm": 6.144
+  },
+  "grasp_point_tool_m": [
+    -0.0063,
+    0.09144,
+    0.00529
+  ],
+  "demonstration_valid": true,
+  "frames": [
+    {
+      "time_sec": 0.0,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.053,
+          0.0373,
+          0.54821
+        ],
+        "orientation_xyzw": [
+          -0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          330.19,
+          67.818,
+          298.371
+        ],
+        "orientation_xyzw": [
+          0.999644,
+          0.023934,
+          -0.011012,
+          -0.004154
+        ]
+      },
+      "grasp_point_base_mm": [
+        328.149,
+        -23.77,
+        292.411
+      ],
+      "tracking": {
+        "visible_keypoints": 24,
+        "valid_depth_points": 24,
+        "rigid_fit_rmse_mm": 0.0,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 0.4618,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.05283,
+          0.03671,
+          0.54833
+        ],
+        "orientation_xyzw": [
+          -0.004678,
+          0.000769,
+          -0.001883,
+          0.999987
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          330.33,
+          68.411,
+          298.248
+        ],
+        "orientation_xyzw": [
+          0.999614,
+          0.025865,
+          -0.010124,
+          0.000483
+        ]
+      },
+      "grasp_point_base_mm": [
+        328.662,
+        -23.235,
+        293.126
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 1.606,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 0.4781,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.05271,
+          0.03686,
+          0.54707
+        ],
+        "orientation_xyzw": [
+          -0.004786,
+          0.000935,
+          -0.002249,
+          0.999986
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          330.485,
+          68.266,
+          299.51
+        ],
+        "orientation_xyzw": [
+          0.999606,
+          0.026231,
+          -0.009954,
+          0.000584
+        ]
+      },
+      "grasp_point_base_mm": [
+        328.887,
+        -23.383,
+        294.404
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 1.162,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 0.5008,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.05286,
+          0.03664,
+          0.54754
+        ],
+        "orientation_xyzw": [
+          -0.011005,
+          0.005756,
+          -0.003233,
+          0.999918
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          330.312,
+          68.477,
+          299.046
+        ],
+        "orientation_xyzw": [
+          0.999594,
+          0.027261,
+          -0.00498,
+          0.006675
+        ]
+      },
+      "grasp_point_base_mm": [
+        328.962,
+        -23.229,
+        295.015
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 2.061,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 0.5339,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.05263,
+          0.03656,
+          0.54693
+        ],
+        "orientation_xyzw": [
+          -0.01066,
+          0.006687,
+          -0.003309,
+          0.999915
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          330.555,
+          68.564,
+          299.648
+        ],
+        "orientation_xyzw": [
+          0.999598,
+          0.027329,
+          -0.004058,
+          0.006306
+        ]
+      },
+      "grasp_point_base_mm": [
+        329.225,
+        -23.139,
+        295.543
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 2.379,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 0.5673,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.05288,
+          0.0368,
+          0.54722
+        ],
+        "orientation_xyzw": [
+          -0.008158,
+          0.003866,
+          -0.002027,
+          0.999957
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          330.315,
+          68.315,
+          299.364
+        ],
+        "orientation_xyzw": [
+          0.999629,
+          0.026033,
+          -0.006944,
+          0.003887
+        ]
+      },
+      "grasp_point_base_mm": [
+        328.716,
+        -23.364,
+        294.839
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 2.242,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 0.6006,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.05284,
+          0.03674,
+          0.54675
+        ],
+        "orientation_xyzw": [
+          -0.00482,
+          0.006144,
+          -0.001458,
+          0.999968
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          330.354,
+          68.37,
+          299.828
+        ],
+        "orientation_xyzw": [
+          0.999665,
+          0.025419,
+          -0.004749,
+          0.000502
+        ]
+      },
+      "grasp_point_base_mm": [
+        328.66,
+        -23.273,
+        294.666
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 1.979,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 0.6343,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.05275,
+          0.03706,
+          0.54667
+        ],
+        "orientation_xyzw": [
+          -0.01824,
+          0.012867,
+          -0.003883,
+          0.999743
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          330.47,
+          68.054,
+          299.906
+        ],
+        "orientation_xyzw": [
+          0.999512,
+          0.027957,
+          0.002305,
+          0.01373
+        ]
+      },
+      "grasp_point_base_mm": [
+        329.314,
+        -23.701,
+        297.114
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 3.392,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 0.6674,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.05296,
+          0.03707,
+          0.54742
+        ],
+        "orientation_xyzw": [
+          -0.004149,
+          -0.001906,
+          -4.4e-05,
+          0.99999
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          330.243,
+          68.042,
+          299.158
+        ],
+        "orientation_xyzw": [
+          0.999629,
+          0.024032,
+          -0.012818,
+          3.9e-05
+        ]
+      },
+      "grasp_point_base_mm": [
+        328.211,
+        -23.594,
+        293.981
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 1.518,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 0.7009,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.05252,
+          0.03698,
+          0.54813
+        ],
+        "orientation_xyzw": [
+          -0.000746,
+          -0.00385,
+          0.000347,
+          0.999992
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          330.662,
+          68.163,
+          298.437
+        ],
+        "orientation_xyzw": [
+          0.999606,
+          0.023611,
+          -0.014845,
+          -0.003312
+        ]
+      },
+      "grasp_point_base_mm": [
+        328.522,
+        -23.435,
+        292.664
+      ],
+      "tracking": {
+        "visible_keypoints": 18,
+        "valid_depth_points": 18,
+        "rigid_fit_rmse_mm": 1.612,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 0.7348,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.0517,
+          0.03717,
+          0.54769
+        ],
+        "orientation_xyzw": [
+          -0.007487,
+          0.000873,
+          -0.000423,
+          0.999971
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          331.491,
+          68.004,
+          298.86
+        ],
+        "orientation_xyzw": [
+          0.999646,
+          0.024436,
+          -0.009959,
+          0.003306
+        ]
+      },
+      "grasp_point_base_mm": [
+        329.57,
+        -23.665,
+        294.256
+      ],
+      "tracking": {
+        "visible_keypoints": 18,
+        "valid_depth_points": 18,
+        "rigid_fit_rmse_mm": 2.105,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 0.7674,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.05174,
+          0.0371,
+          0.54784
+        ],
+        "orientation_xyzw": [
+          -0.010575,
+          0.007093,
+          0.000505,
+          0.999919
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          331.451,
+          68.073,
+          298.715
+        ],
+        "orientation_xyzw": [
+          0.999697,
+          0.023514,
+          -0.00367,
+          0.006254
+        ]
+      },
+      "grasp_point_base_mm": [
+        329.425,
+        -23.617,
+        294.599
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 3.305,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 0.801,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.05237,
+          0.0363,
+          0.54712
+        ],
+        "orientation_xyzw": [
+          -0.017391,
+          0.015374,
+          -0.001205,
+          0.99973
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          330.795,
+          68.832,
+          299.459
+        ],
+        "orientation_xyzw": [
+          0.999587,
+          0.02526,
+          0.004781,
+          0.012851
+        ]
+      },
+      "grasp_point_base_mm": [
+        329.164,
+        -22.91,
+        296.484
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 2.803,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 0.8342,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.0528,
+          0.03633,
+          0.54723
+        ],
+        "orientation_xyzw": [
+          -0.004845,
+          0.005551,
+          0.001171,
+          0.999972
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          330.364,
+          68.789,
+          299.352
+        ],
+        "orientation_xyzw": [
+          0.999726,
+          0.022794,
+          -0.005352,
+          0.00057
+        ]
+      },
+      "grasp_point_base_mm": [
+        328.183,
+        -22.846,
+        294.21
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 2.917,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 0.8676,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.05319,
+          0.03629,
+          0.54735
+        ],
+        "orientation_xyzw": [
+          -0.004179,
+          0.002407,
+          0.000711,
+          0.999988
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          329.978,
+          68.81,
+          299.244
+        ],
+        "orientation_xyzw": [
+          0.999693,
+          0.023259,
+          -0.008509,
+          -2.6e-05
+        ]
+      },
+      "grasp_point_base_mm": [
+        327.848,
+        -22.821,
+        294.019
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 1.503,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 0.901,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.05348,
+          0.0353,
+          0.54684
+        ],
+        "orientation_xyzw": [
+          -0.018412,
+          -0.024207,
+          0.00121,
+          0.999537
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          329.652,
+          69.779,
+          299.768
+        ],
+        "orientation_xyzw": [
+          0.99902,
+          0.023017,
+          -0.03477,
+          0.014846
+        ]
+      },
+      "grasp_point_base_mm": [
+        327.31,
+        -21.968,
+        297.5
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 3.956,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 0.934,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.05339,
+          0.03526,
+          0.54575
+        ],
+        "orientation_xyzw": [
+          -0.020302,
+          -0.026274,
+          0.002449,
+          0.999446
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          329.761,
+          69.815,
+          300.859
+        ],
+        "orientation_xyzw": [
+          0.998944,
+          0.021806,
+          -0.036796,
+          0.016799
+        ]
+      },
+      "grasp_point_base_mm": [
+        327.196,
+        -21.934,
+        298.974
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 4.215,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 0.9676,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.05353,
+          0.03524,
+          0.54661
+        ],
+        "orientation_xyzw": [
+          -0.021726,
+          -0.018876,
+          0.001305,
+          0.999585
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          329.602,
+          69.837,
+          300.002
+        ],
+        "orientation_xyzw": [
+          0.999143,
+          0.022937,
+          -0.029363,
+          0.018033
+        ]
+      },
+      "grasp_point_base_mm": [
+        327.302,
+        -21.923,
+        298.27
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 4.313,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 1.0028,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.05372,
+          0.03517,
+          0.54599
+        ],
+        "orientation_xyzw": [
+          -0.014852,
+          -0.018746,
+          0.002044,
+          0.999712
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          329.424,
+          69.89,
+          300.625
+        ],
+        "orientation_xyzw": [
+          0.99926,
+          0.022126,
+          -0.029402,
+          0.011165
+        ]
+      },
+      "grasp_point_base_mm": [
+        326.936,
+        -21.833,
+        297.638
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 3.667,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 1.0359,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.054,
+          0.03501,
+          0.54737
+        ],
+        "orientation_xyzw": [
+          -0.013053,
+          -0.000962,
+          0.001082,
+          0.999914
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          329.106,
+          70.046,
+          299.254
+        ],
+        "orientation_xyzw": [
+          0.999628,
+          0.022999,
+          -0.011665,
+          0.00893
+        ]
+      },
+      "grasp_point_base_mm": [
+        326.917,
+        -21.663,
+        295.697
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 4.037,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 1.0674,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.05393,
+          0.03521,
+          0.54712
+        ],
+        "orientation_xyzw": [
+          -0.013741,
+          -0.002639,
+          0.00172,
+          0.999901
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          329.184,
+          69.853,
+          299.497
+        ],
+        "orientation_xyzw": [
+          0.999614,
+          0.022375,
+          -0.013327,
+          0.009665
+        ]
+      },
+      "grasp_point_base_mm": [
+        326.868,
+        -21.859,
+        296.091
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 3.428,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 1.1008,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.0538,
+          0.03481,
+          0.54598
+        ],
+        "orientation_xyzw": [
+          -0.019593,
+          -0.014024,
+          0.002729,
+          0.999706
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          329.321,
+          70.245,
+          300.638
+        ],
+        "orientation_xyzw": [
+          0.999343,
+          0.021473,
+          -0.024571,
+          0.015799
+        ]
+      },
+      "grasp_point_base_mm": [
+        326.774,
+        -21.498,
+        298.46
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 4.182,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 1.1342,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.05405,
+          0.03445,
+          0.54754
+        ],
+        "orientation_xyzw": [
+          -0.012258,
+          0.007164,
+          0.001726,
+          0.999898
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          329.027,
+          70.606,
+          299.092
+        ],
+        "orientation_xyzw": [
+          0.999713,
+          0.022311,
+          -0.003564,
+          0.007948
+        ]
+      },
+      "grasp_point_base_mm": [
+        326.783,
+        -21.093,
+        295.287
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 3.08,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 1.1675,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.05382,
+          0.03426,
+          0.54638
+        ],
+        "orientation_xyzw": [
+          -0.013834,
+          -0.003888,
+          0.00233,
+          0.999894
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          329.272,
+          70.796,
+          300.248
+        ],
+        "orientation_xyzw": [
+          0.999609,
+          0.021771,
+          -0.014577,
+          0.009795
+        ]
+      },
+      "grasp_point_base_mm": [
+        326.835,
+        -20.914,
+        296.879
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 2.797,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 1.2007,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.05386,
+          0.03405,
+          0.54655
+        ],
+        "orientation_xyzw": [
+          -0.010573,
+          -0.010139,
+          0.004375,
+          0.999883
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          329.213,
+          71.006,
+          300.078
+        ],
+        "orientation_xyzw": [
+          0.999564,
+          0.019716,
+          -0.020911,
+          0.006707
+        ]
+      },
+      "grasp_point_base_mm": [
+        326.334,
+        -20.672,
+        296.207
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 2.609,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 1.3099,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.05355,
+          0.03379,
+          0.54704
+        ],
+        "orientation_xyzw": [
+          -0.009027,
+          0.00454,
+          0.005782,
+          0.999932
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          329.506,
+          71.282,
+          299.584
+        ],
+        "orientation_xyzw": [
+          0.999802,
+          0.018234,
+          -0.006281,
+          0.004826
+        ]
+      },
+      "grasp_point_base_mm": [
+        326.485,
+        -20.369,
+        295.234
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 2.985,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 1.3363,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.05344,
+          0.03433,
+          0.54608
+        ],
+        "orientation_xyzw": [
+          -0.014776,
+          -0.015372,
+          0.006924,
+          0.999749
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          329.661,
+          70.749,
+          300.535
+        ],
+        "orientation_xyzw": [
+          0.999451,
+          0.017233,
+          -0.026051,
+          0.011062
+        ]
+      },
+      "grasp_point_base_mm": [
+        326.303,
+        -20.945,
+        297.522
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 4.748,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 1.3677,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.05287,
+          0.03414,
+          0.54574
+        ],
+        "orientation_xyzw": [
+          -0.012127,
+          -0.016838,
+          0.0101,
+          0.999734
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          330.222,
+          70.959,
+          300.863
+        ],
+        "orientation_xyzw": [
+          0.999485,
+          0.014035,
+          -0.027594,
+          0.008485
+        ]
+      },
+      "grasp_point_base_mm": [
+        326.253,
+        -20.695,
+        297.409
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 4.049,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 1.401,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.0522,
+          0.03436,
+          0.54533
+        ],
+        "orientation_xyzw": [
+          -0.010925,
+          -0.013251,
+          0.011003,
+          0.999792
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          330.917,
+          70.766,
+          301.253
+        ],
+        "orientation_xyzw": [
+          0.999599,
+          0.013106,
+          -0.02404,
+          0.007207
+        ]
+      },
+      "grasp_point_base_mm": [
+        326.801,
+        -20.871,
+        297.532
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 3.091,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 1.4343,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.05215,
+          0.03434,
+          0.5434
+        ],
+        "orientation_xyzw": [
+          -0.01766,
+          -0.007646,
+          0.010751,
+          0.999757
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          331.002,
+          70.781,
+          303.184
+        ],
+        "orientation_xyzw": [
+          0.999648,
+          0.013407,
+          -0.018275,
+          0.013803
+        ]
+      },
+      "grasp_point_base_mm": [
+        327.015,
+        -20.901,
+        300.609
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 3.914,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 1.4678,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.0517,
+          0.03426,
+          0.54141
+        ],
+        "orientation_xyzw": [
+          -0.017389,
+          -0.021416,
+          0.01189,
+          0.999549
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          331.493,
+          70.861,
+          305.165
+        ],
+        "orientation_xyzw": [
+          0.999314,
+          0.012318,
+          -0.032049,
+          0.013874
+        ]
+      },
+      "grasp_point_base_mm": [
+        327.204,
+        -20.812,
+        302.756
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 4.102,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 1.5247,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.05058,
+          0.03497,
+          0.54001
+        ],
+        "orientation_xyzw": [
+          -0.011048,
+          0.003717,
+          0.012135,
+          0.999858
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          332.68,
+          70.2,
+          306.535
+        ],
+        "orientation_xyzw": [
+          0.99988,
+          0.011906,
+          -0.007081,
+          0.006936
+        ]
+      },
+      "grasp_point_base_mm": [
+        328.495,
+        -21.425,
+        302.588
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 2.694,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 1.5419,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.04935,
+          0.03512,
+          0.53612
+        ],
+        "orientation_xyzw": [
+          -0.024274,
+          -0.00507,
+          0.009026,
+          0.999652
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          334.007,
+          70.072,
+          310.395
+        ],
+        "orientation_xyzw": [
+          0.999557,
+          0.015192,
+          -0.015533,
+          0.020334
+        ]
+      },
+      "grasp_point_base_mm": [
+        330.387,
+        -21.651,
+        308.984
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 4.101,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 1.5682,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.04837,
+          0.03543,
+          0.53326
+        ],
+        "orientation_xyzw": [
+          -0.023285,
+          -0.007432,
+          0.010127,
+          0.99965
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          335.06,
+          69.785,
+          313.231
+        ],
+        "orientation_xyzw": [
+          0.999552,
+          0.014089,
+          -0.017923,
+          0.019414
+        ]
+      },
+      "grasp_point_base_mm": [
+        331.22,
+        -21.926,
+        311.678
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 4.428,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 1.6014,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.04779,
+          0.03563,
+          0.53021
+        ],
+        "orientation_xyzw": [
+          0.001368,
+          0.001752,
+          0.015776,
+          0.999873
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          335.712,
+          69.596,
+          316.269
+        ],
+        "orientation_xyzw": [
+          0.999909,
+          0.008139,
+          -0.009358,
+          -0.005388
+        ]
+      },
+      "grasp_point_base_mm": [
+        330.794,
+        -21.869,
+        310.097
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 2.724,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 1.6379,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.04717,
+          0.0364,
+          0.52483
+        ],
+        "orientation_xyzw": [
+          -0.027431,
+          -0.015368,
+          0.011116,
+          0.999444
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          336.495,
+          68.81,
+          321.619
+        ],
+        "orientation_xyzw": [
+          0.999299,
+          0.013175,
+          -0.025759,
+          0.023761
+        ]
+      },
+      "grasp_point_base_mm": [
+        332.457,
+        -22.904,
+        320.948
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 5.329,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 1.671,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.04662,
+          0.03689,
+          0.5211
+        ],
+        "orientation_xyzw": [
+          -0.024049,
+          -0.025224,
+          0.012599,
+          0.999313
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          337.148,
+          68.324,
+          325.335
+        ],
+        "orientation_xyzw": [
+          0.999081,
+          0.011693,
+          -0.035697,
+          0.020632
+        ]
+      },
+      "grasp_point_base_mm": [
+        332.763,
+        -23.369,
+        324.207
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 5.087,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 1.7012,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.04614,
+          0.03679,
+          0.51798
+        ],
+        "orientation_xyzw": [
+          -0.032039,
+          -0.013184,
+          0.008973,
+          0.999359
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          337.694,
+          68.42,
+          328.442
+        ],
+        "orientation_xyzw": [
+          0.999207,
+          0.015357,
+          -0.023455,
+          0.028291
+        ]
+      },
+      "grasp_point_base_mm": [
+        334.089,
+        -23.314,
+        328.569
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 5.966,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 1.7353,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.04538,
+          0.03696,
+          0.51605
+        ],
+        "orientation_xyzw": [
+          0.01013,
+          0.001946,
+          0.012549,
+          0.999868
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          338.504,
+          68.275,
+          330.352
+        ],
+        "orientation_xyzw": [
+          0.999792,
+          0.011267,
+          -0.00936,
+          -0.014188
+        ]
+      },
+      "grasp_point_base_mm": [
+        334.142,
+        -23.095,
+        322.566
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 2.603,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 1.7681,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.04391,
+          0.03707,
+          0.51017
+        ],
+        "orientation_xyzw": [
+          -0.007204,
+          -0.022496,
+          0.011358,
+          0.999656
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          340.099,
+          68.184,
+          336.202
+        ],
+        "orientation_xyzw": [
+          0.999355,
+          0.012745,
+          -0.033372,
+          0.003713
+        ]
+      },
+      "grasp_point_base_mm": [
+        335.816,
+        -23.422,
+        331.944
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 4.802,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 1.8014,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.04217,
+          0.03873,
+          0.50795
+        ],
+        "orientation_xyzw": [
+          0.008731,
+          0.020927,
+          0.008011,
+          0.999711
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          341.975,
+          66.599,
+          338.367
+        ],
+        "orientation_xyzw": [
+          0.999741,
+          0.015736,
+          0.009668,
+          -0.013293
+        ]
+      },
+      "grasp_point_base_mm": [
+        338.681,
+        -24.813,
+        330.551
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 3.481,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 1.8716,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.03857,
+          0.03925,
+          0.49689
+        ],
+        "orientation_xyzw": [
+          0.00173,
+          -0.009625,
+          0.008751,
+          0.999914
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          345.838,
+          66.162,
+          349.34
+        ],
+        "orientation_xyzw": [
+          0.999654,
+          0.015206,
+          -0.020711,
+          -0.005556
+        ]
+      },
+      "grasp_point_base_mm": [
+        342.086,
+        -25.363,
+        343.24
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 4.529,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 1.9018,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.0368,
+          0.04023,
+          0.49266
+        ],
+        "orientation_xyzw": [
+          -0.004961,
+          0.016495,
+          0.007133,
+          0.999826
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          347.745,
+          65.236,
+          353.523
+        ],
+        "orientation_xyzw": [
+          0.999843,
+          0.016786,
+          0.005567,
+          0.00049
+        ]
+      },
+      "grasp_point_base_mm": [
+        344.578,
+        -26.363,
+        348.268
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 5.354,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 1.9347,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.03496,
+          0.04158,
+          0.48689
+        ],
+        "orientation_xyzw": [
+          -0.009583,
+          -0.010078,
+          0.007008,
+          0.999879
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          349.771,
+          63.93,
+          359.237
+        ],
+        "orientation_xyzw": [
+          0.99962,
+          0.017073,
+          -0.020886,
+          0.005745
+        ]
+      },
+      "grasp_point_base_mm": [
+        346.404,
+        -27.724,
+        355.2
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 18,
+        "rigid_fit_rmse_mm": 4.015,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 1.9684,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.03363,
+          0.04241,
+          0.48345
+        ],
+        "orientation_xyzw": [
+          -0.005084,
+          -0.012906,
+          0.006777,
+          0.999881
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          351.216,
+          63.135,
+          362.649
+        ],
+        "orientation_xyzw": [
+          0.999566,
+          0.017266,
+          -0.023819,
+          0.001313
+        ]
+      },
+      "grasp_point_base_mm": [
+        347.838,
+        -28.481,
+        357.828
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 18,
+        "rigid_fit_rmse_mm": 4.049,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 2.0017,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.03272,
+          0.04322,
+          0.47892
+        ],
+        "orientation_xyzw": [
+          -0.007374,
+          0.004135,
+          0.006428,
+          0.999944
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          352.264,
+          62.34,
+          367.15
+        ],
+        "orientation_xyzw": [
+          0.999818,
+          0.017571,
+          -0.006729,
+          0.00319
+        ]
+      },
+      "grasp_point_base_mm": [
+        349.115,
+        -29.293,
+        362.506
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 3.781,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 2.0351,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.03189,
+          0.04406,
+          0.47443
+        ],
+        "orientation_xyzw": [
+          -0.006371,
+          -0.019112,
+          0.006001,
+          0.999779
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          353.231,
+          61.507,
+          371.605
+        ],
+        "orientation_xyzw": [
+          0.999383,
+          0.018079,
+          -0.029988,
+          0.00274
+        ]
+      },
+      "grasp_point_base_mm": [
+        349.95,
+        -30.129,
+        367.102
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 18,
+        "rigid_fit_rmse_mm": 4.504,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 2.0686,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.03149,
+          0.04507,
+          0.47034
+        ],
+        "orientation_xyzw": [
+          -0.008498,
+          -0.021863,
+          0.003886,
+          0.999717
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          353.772,
+          60.484,
+          375.682
+        ],
+        "orientation_xyzw": [
+          0.999249,
+          0.020228,
+          -0.032677,
+          0.004909
+        ]
+      },
+      "grasp_point_base_mm": [
+        350.872,
+        -31.184,
+        371.59
+      ],
+      "tracking": {
+        "visible_keypoints": 18,
+        "valid_depth_points": 18,
+        "rigid_fit_rmse_mm": 4.377,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 2.1287,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.03064,
+          0.0444,
+          0.46658
+        ],
+        "orientation_xyzw": [
+          -0.004473,
+          0.00496,
+          0.002209,
+          0.999975
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          354.67,
+          61.157,
+          379.43
+        ],
+        "orientation_xyzw": [
+          0.999746,
+          0.021754,
+          -0.005956,
+          0.000224
+        ]
+      },
+      "grasp_point_base_mm": [
+        352.292,
+        -30.469,
+        374.231
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 5.364,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 2.1456,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.03014,
+          0.04534,
+          0.46022
+        ],
+        "orientation_xyzw": [
+          -0.010223,
+          -0.013844,
+          0.000814,
+          0.999852
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          355.358,
+          60.195,
+          385.762
+        ],
+        "orientation_xyzw": [
+          0.999405,
+          0.023287,
+          -0.024609,
+          0.006407
+        ]
+      },
+      "grasp_point_base_mm": [
+        353.099,
+        -31.499,
+        381.855
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 4.784,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 2.1717,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.02971,
+          0.04601,
+          0.45651
+        ],
+        "orientation_xyzw": [
+          -0.004978,
+          0.0148,
+          -0.001333,
+          0.999877
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          355.899,
+          59.523,
+          389.458
+        ],
+        "orientation_xyzw": [
+          0.999673,
+          0.025257,
+          0.003909,
+          0.000454
+        ]
+      },
+      "grasp_point_base_mm": [
+        354.267,
+        -32.117,
+        384.218
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 5.624,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 2.2019,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.0295,
+          0.04642,
+          0.45136
+        ],
+        "orientation_xyzw": [
+          -0.005369,
+          0.014404,
+          -0.003006,
+          0.999877
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          356.246,
+          59.079,
+          394.603
+        ],
+        "orientation_xyzw": [
+          0.999631,
+          0.026935,
+          0.003529,
+          0.000837
+        ]
+      },
+      "grasp_point_base_mm": [
+        354.917,
+        -32.57,
+        389.437
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 5.138,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 2.2349,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.02942,
+          0.04793,
+          0.44713
+        ],
+        "orientation_xyzw": [
+          -0.008348,
+          0.022634,
+          -0.008845,
+          0.99967
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          356.489,
+          57.541,
+          398.81
+        ],
+        "orientation_xyzw": [
+          0.999386,
+          0.032766,
+          0.011854,
+          0.003554
+        ]
+      },
+      "grasp_point_base_mm": [
+        356.312,
+        -34.142,
+        394.092
+      ],
+      "tracking": {
+        "visible_keypoints": 18,
+        "valid_depth_points": 18,
+        "rigid_fit_rmse_mm": 4.562,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 2.2682,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.02971,
+          0.04966,
+          0.44184
+        ],
+        "orientation_xyzw": [
+          0.012261,
+          0.012836,
+          -0.010238,
+          0.99979
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          356.401,
+          55.756,
+          404.096
+        ],
+        "orientation_xyzw": [
+          0.99928,
+          0.033975,
+          0.001571,
+          -0.016829
+        ]
+      },
+      "grasp_point_base_mm": [
+        356.34,
+        -35.665,
+        395.714
+      ],
+      "tracking": {
+        "visible_keypoints": 18,
+        "valid_depth_points": 18,
+        "rigid_fit_rmse_mm": 5.744,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 2.3017,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.02918,
+          0.0502,
+          0.43796
+        ],
+        "orientation_xyzw": [
+          -0.000196,
+          0.028135,
+          -0.009751,
+          0.999557
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          357.049,
+          55.213,
+          407.955
+        ],
+        "orientation_xyzw": [
+          0.999278,
+          0.033557,
+          0.017163,
+          -0.004737
+        ]
+      },
+      "grasp_point_base_mm": [
+        357.094,
+        -36.378,
+        401.688
+      ],
+      "tracking": {
+        "visible_keypoints": 18,
+        "valid_depth_points": 18,
+        "rigid_fit_rmse_mm": 6.025,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 2.3352,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.02883,
+          0.05076,
+          0.43175
+        ],
+        "orientation_xyzw": [
+          0.003445,
+          0.029965,
+          -0.008592,
+          0.999508
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          357.563,
+          54.622,
+          414.156
+        ],
+        "orientation_xyzw": [
+          0.999263,
+          0.032349,
+          0.018901,
+          -0.008407
+        ]
+      },
+      "grasp_point_base_mm": [
+        357.419,
+        -36.919,
+        407.203
+      ],
+      "tracking": {
+        "visible_keypoints": 18,
+        "valid_depth_points": 18,
+        "rigid_fit_rmse_mm": 4.884,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 2.3683,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.0294,
+          0.04958,
+          0.42499
+        ],
+        "orientation_xyzw": [
+          0.001225,
+          -0.017789,
+          -0.007139,
+          0.999816
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          357.082,
+          55.725,
+          420.934
+        ],
+        "orientation_xyzw": [
+          0.999088,
+          0.031127,
+          -0.028793,
+          -0.00503
+        ]
+      },
+      "grasp_point_base_mm": [
+        356.16,
+        -35.879,
+        414.928
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 6.38,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 2.4341,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.03026,
+          0.04964,
+          0.4213
+        ],
+        "orientation_xyzw": [
+          0.000856,
+          0.015525,
+          -0.012722,
+          0.999798
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          356.313,
+          55.597,
+          424.64
+        ],
+        "orientation_xyzw": [
+          0.999305,
+          0.036573,
+          0.004542,
+          -0.00552
+        ]
+      },
+      "grasp_point_base_mm": [
+        356.765,
+        -35.988,
+        418.311
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 5.704,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 2.4534,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.03127,
+          0.0492,
+          0.41974
+        ],
+        "orientation_xyzw": [
+          0.020143,
+          0.014645,
+          -0.010176,
+          0.999638
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          355.318,
+          55.973,
+          426.223
+        ],
+        "orientation_xyzw": [
+          0.999116,
+          0.033816,
+          0.003192,
+          -0.02475
+        ]
+      },
+      "grasp_point_base_mm": [
+        355.251,
+        -35.303,
+        416.384
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 6.352,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 2.4713,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.03256,
+          0.04856,
+          0.41584
+        ],
+        "orientation_xyzw": [
+          0.016811,
+          -0.01179,
+          -0.008237,
+          0.999755
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          354.082,
+          56.525,
+          430.155
+        ],
+        "orientation_xyzw": [
+          0.999003,
+          0.032026,
+          -0.023164,
+          -0.020766
+        ]
+      },
+      "grasp_point_base_mm": [
+        353.314,
+        -34.841,
+        421.228
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 6.741,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 2.502,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.03353,
+          0.04862,
+          0.41453
+        ],
+        "orientation_xyzw": [
+          0.034135,
+          0.009972,
+          -0.008978,
+          0.999327
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          353.148,
+          56.407,
+          431.488
+        ],
+        "orientation_xyzw": [
+          0.998725,
+          0.032476,
+          -0.001816,
+          -0.038611
+        ]
+      },
+      "grasp_point_base_mm": [
+        352.748,
+        -34.565,
+        419.157
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 18,
+        "rigid_fit_rmse_mm": 8.003,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 2.5354,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.03476,
+          0.04883,
+          0.4141
+        ],
+        "orientation_xyzw": [
+          0.037878,
+          -0.00293,
+          -0.007418,
+          0.999251
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          351.934,
+          56.128,
+          431.945
+        ],
+        "orientation_xyzw": [
+          0.998528,
+          0.030926,
+          -0.014809,
+          -0.042027
+        ]
+      },
+      "grasp_point_base_mm": [
+        351.013,
+        -34.767,
+        419.086
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 18,
+        "rigid_fit_rmse_mm": 8.418,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 2.5685,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.03577,
+          0.0486,
+          0.4128
+        ],
+        "orientation_xyzw": [
+          0.033358,
+          -0.000434,
+          -0.008752,
+          0.999405
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          350.943,
+          56.306,
+          433.27
+        ],
+        "orientation_xyzw": [
+          0.998697,
+          0.032303,
+          -0.012201,
+          -0.037583
+        ]
+      },
+      "grasp_point_base_mm": [
+        350.333,
+        -34.699,
+        421.197
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 18,
+        "rigid_fit_rmse_mm": 7.884,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 2.6019,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.03624,
+          0.04845,
+          0.4123
+        ],
+        "orientation_xyzw": [
+          0.032417,
+          -0.005175,
+          -0.009113,
+          0.999419
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          350.48,
+          56.428,
+          433.777
+        ],
+        "orientation_xyzw": [
+          0.998654,
+          0.032695,
+          -0.016917,
+          -0.036533
+        ]
+      },
+      "grasp_point_base_mm": [
+        349.865,
+        -34.606,
+        421.927
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 7.978,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 2.635,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.03674,
+          0.04785,
+          0.41185
+        ],
+        "orientation_xyzw": [
+          0.018024,
+          -0.009086,
+          -0.011676,
+          0.999728
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          349.961,
+          57.002,
+          434.243
+        ],
+        "orientation_xyzw": [
+          0.998918,
+          0.035439,
+          -0.020475,
+          -0.022081
+        ]
+      },
+      "grasp_point_base_mm": [
+        349.849,
+        -34.341,
+        425.043
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 7.415,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 2.709,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.03742,
+          0.04917,
+          0.41196
+        ],
+        "orientation_xyzw": [
+          0.006951,
+          0.006925,
+          -0.020363,
+          0.999745
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          349.346,
+          55.645,
+          434.141
+        ],
+        "orientation_xyzw": [
+          0.998949,
+          0.044178,
+          -0.004169,
+          -0.011491
+        ]
+      },
+      "grasp_point_base_mm": [
+        351.084,
+        -35.846,
+        426.764
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 6.346,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 2.7353,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.03798,
+          0.04926,
+          0.41209
+        ],
+        "orientation_xyzw": [
+          0.006522,
+          0.006646,
+          -0.022795,
+          0.999697
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          348.786,
+          55.531,
+          434.019
+        ],
+        "orientation_xyzw": [
+          0.998842,
+          0.046615,
+          -0.004427,
+          -0.011083
+        ]
+      },
+      "grasp_point_base_mm": [
+        350.968,
+        -35.957,
+        426.716
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 18,
+        "rigid_fit_rmse_mm": 6.426,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 2.7687,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.03837,
+          0.04898,
+          0.41219
+        ],
+        "orientation_xyzw": [
+          0.012443,
+          0.008658,
+          -0.02315,
+          0.999617
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          348.378,
+          55.791,
+          433.928
+        ],
+        "orientation_xyzw": [
+          0.998751,
+          0.046894,
+          -0.002555,
+          -0.017053
+        ]
+      },
+      "grasp_point_base_mm": [
+        350.628,
+        -35.601,
+        425.525
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 6.595,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 2.8023,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.03907,
+          0.04812,
+          0.41151
+        ],
+        "orientation_xyzw": [
+          0.014364,
+          -0.005403,
+          -0.019854,
+          0.999685
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          347.66,
+          56.619,
+          434.628
+        ],
+        "orientation_xyzw": [
+          0.998735,
+          0.043638,
+          -0.016672,
+          -0.0186
+        ]
+      },
+      "grasp_point_base_mm": [
+        349.117,
+        -34.769,
+        426.012
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 6.791,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 2.8353,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.03935,
+          0.04765,
+          0.41138
+        ],
+        "orientation_xyzw": [
+          0.012068,
+          0.00355,
+          -0.021075,
+          0.999699
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          347.362,
+          57.073,
+          434.774
+        ],
+        "orientation_xyzw": [
+          0.998828,
+          0.044847,
+          -0.007662,
+          -0.016533
+        ]
+      },
+      "grasp_point_base_mm": [
+        349.168,
+        -34.34,
+        426.49
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 6.723,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 2.8685,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.03917,
+          0.04682,
+          0.40972
+        ],
+        "orientation_xyzw": [
+          0.008461,
+          -0.015212,
+          -0.02149,
+          0.999618
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          347.53,
+          57.889,
+          436.432
+        ],
+        "orientation_xyzw": [
+          0.998545,
+          0.045377,
+          -0.026328,
+          -0.012483
+        ]
+      },
+      "grasp_point_base_mm": [
+        349.208,
+        -33.597,
+        428.976
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 7.176,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 2.902,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.0382,
+          0.04716,
+          0.41027
+        ],
+        "orientation_xyzw": [
+          0.006029,
+          0.003026,
+          -0.028867,
+          0.99956
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          348.509,
+          57.607,
+          435.863
+        ],
+        "orientation_xyzw": [
+          0.998522,
+          0.052702,
+          -0.008007,
+          -0.010569
+        ]
+      },
+      "grasp_point_base_mm": [
+        351.763,
+        -33.856,
+        428.66
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 18,
+        "rigid_fit_rmse_mm": 6.341,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 2.9646,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.03777,
+          0.04654,
+          0.4097
+        ],
+        "orientation_xyzw": [
+          0.011557,
+          -0.046313,
+          -0.011021,
+          0.998799
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          348.916,
+          58.239,
+          436.427
+        ],
+        "orientation_xyzw": [
+          0.997622,
+          0.034988,
+          -0.057526,
+          -0.014714
+        ]
+      },
+      "grasp_point_base_mm": [
+        348.29,
+        -33.249,
+        428.836
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 6.875,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 2.9959,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.03605,
+          0.04529,
+          0.40968
+        ],
+        "orientation_xyzw": [
+          0.004034,
+          -0.039113,
+          -0.012417,
+          0.99915
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          350.582,
+          59.576,
+          436.419
+        ],
+        "orientation_xyzw": [
+          0.998049,
+          0.036445,
+          -0.050147,
+          -0.007383
+        ]
+      },
+      "grasp_point_base_mm": [
+        350.383,
+        -32.011,
+        430.1
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 7.133,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 3.0134,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.03323,
+          0.04388,
+          0.41036
+        ],
+        "orientation_xyzw": [
+          0.010814,
+          -0.016298,
+          -0.020383,
+          0.999601
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          353.313,
+          61.117,
+          435.689
+        ],
+        "orientation_xyzw": [
+          0.998533,
+          0.044249,
+          -0.027475,
+          -0.014796
+        ]
+      },
+      "grasp_point_base_mm": [
+        354.757,
+        -30.339,
+        427.821
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 7.371,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 3.0359,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.03024,
+          0.04255,
+          0.40955
+        ],
+        "orientation_xyzw": [
+          -0.000141,
+          -0.027884,
+          -0.020871,
+          0.999393
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          356.253,
+          62.587,
+          436.444
+        ],
+        "orientation_xyzw": [
+          0.998232,
+          0.044901,
+          -0.03879,
+          -0.003572
+        ]
+      },
+      "grasp_point_base_mm": [
+        357.758,
+        -29.024,
+        430.684
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 7.867,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 3.0701,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.02716,
+          0.04145,
+          0.41159
+        ],
+        "orientation_xyzw": [
+          0.014153,
+          -0.012114,
+          -0.018575,
+          0.999654
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          359.226,
+          63.848,
+          434.351
+        ],
+        "orientation_xyzw": [
+          0.998662,
+          0.042389,
+          -0.023379,
+          -0.018214
+        ]
+      },
+      "grasp_point_base_mm": [
+        360.365,
+        -27.555,
+        425.845
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 7.536,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 3.1034,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.02346,
+          0.03954,
+          0.40952
+        ],
+        "orientation_xyzw": [
+          0.001029,
+          -0.024864,
+          -0.019,
+          0.99951
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          362.881,
+          65.914,
+          436.357
+        ],
+        "orientation_xyzw": [
+          0.998421,
+          0.043008,
+          -0.035808,
+          -0.004794
+        ]
+      },
+      "grasp_point_base_mm": [
+        364.062,
+        -25.688,
+        430.37
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 6.782,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 3.1368,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.01943,
+          0.0382,
+          0.40969
+        ],
+        "orientation_xyzw": [
+          0.010675,
+          -0.013597,
+          -0.013975,
+          0.999753
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          366.835,
+          67.453,
+          436.11
+        ],
+        "orientation_xyzw": [
+          0.998869,
+          0.037838,
+          -0.0248,
+          -0.014652
+        ]
+      },
+      "grasp_point_base_mm": [
+        367.139,
+        -24.017,
+        428.284
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 7.373,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 3.1689,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.01565,
+          0.03617,
+          0.41039
+        ],
+        "orientation_xyzw": [
+          0.01409,
+          -0.017905,
+          -0.017504,
+          0.999587
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          370.498,
+          69.667,
+          435.345
+        ],
+        "orientation_xyzw": [
+          0.998557,
+          0.041342,
+          -0.029171,
+          -0.018001
+        ]
+      },
+      "grasp_point_base_mm": [
+        371.368,
+        -21.746,
+        426.916
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 7.782,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 3.2025,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.01174,
+          0.03538,
+          0.41171
+        ],
+        "orientation_xyzw": [
+          0.009755,
+          -0.014239,
+          -0.015589,
+          0.999729
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          374.338,
+          70.654,
+          433.947
+        ],
+        "orientation_xyzw": [
+          0.998803,
+          0.039463,
+          -0.025412,
+          -0.013735
+        ]
+      },
+      "grasp_point_base_mm": [
+        374.936,
+        -20.829,
+        426.285
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 7.208,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 3.2355,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.00637,
+          0.03247,
+          0.41117
+        ],
+        "orientation_xyzw": [
+          0.013633,
+          -0.019842,
+          -0.020334,
+          0.999503
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          379.57,
+          73.812,
+          434.393
+        ],
+        "orientation_xyzw": [
+          0.998386,
+          0.044182,
+          -0.031083,
+          -0.017529
+        ]
+      },
+      "grasp_point_base_mm": [
+        380.938,
+        -17.602,
+        426.044
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 7.669,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 3.2989,
+      "tool_pose_camera": {
+        "position_m": [
+          -0.00052,
+          0.03134,
+          0.41337
+        ],
+        "orientation_xyzw": [
+          0.017934,
+          0.002687,
+          -0.020273,
+          0.99963
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          385.314,
+          75.241,
+          432.077
+        ],
+        "orientation_xyzw": [
+          0.998744,
+          0.043983,
+          -0.008667,
+          -0.022367
+        ]
+      },
+      "grasp_point_base_mm": [
+        386.936,
+        -16.072,
+        422.733
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 8.592,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 3.3225,
+      "tool_pose_camera": {
+        "position_m": [
+          0.00533,
+          0.03093,
+          0.41256
+        ],
+        "orientation_xyzw": [
+          0.008108,
+          0.012358,
+          -0.016719,
+          0.999751
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          391.149,
+          75.92,
+          432.763
+        ],
+        "orientation_xyzw": [
+          0.999098,
+          0.040501,
+          0.00122,
+          -0.012737
+        ]
+      },
+      "grasp_point_base_mm": [
+        392.281,
+        -15.56,
+        425.133
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 6.208,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 3.3403,
+      "tool_pose_camera": {
+        "position_m": [
+          0.01204,
+          0.02949,
+          0.41221
+        ],
+        "orientation_xyzw": [
+          0.004176,
+          -0.023933,
+          -0.014753,
+          0.999596
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          397.793,
+          77.676,
+          432.983
+        ],
+        "orientation_xyzw": [
+          0.998606,
+          0.038726,
+          -0.034971,
+          -0.007916
+        ]
+      },
+      "grasp_point_base_mm": [
+        398.176,
+        -13.895,
+        426.447
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 7.859,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 3.3698,
+      "tool_pose_camera": {
+        "position_m": [
+          0.01874,
+          0.02801,
+          0.41201
+        ],
+        "orientation_xyzw": [
+          0.001121,
+          -0.001714,
+          -0.015223,
+          0.999882
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          404.414,
+          79.475,
+          433.048
+        ],
+        "orientation_xyzw": [
+          0.999138,
+          0.039144,
+          -0.012688,
+          -0.005401
+        ]
+      },
+      "grasp_point_base_mm": [
+        405.139,
+        -12.116,
+        426.837
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 6.761,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 3.4032,
+      "tool_pose_camera": {
+        "position_m": [
+          0.02526,
+          0.02751,
+          0.41467
+        ],
+        "orientation_xyzw": [
+          0.008577,
+          0.00099,
+          -0.013717,
+          0.999869
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          410.841,
+          80.31,
+          430.253
+        ],
+        "orientation_xyzw": [
+          0.99916,
+          0.037545,
+          -0.010169,
+          -0.012901
+        ]
+      },
+      "grasp_point_base_mm": [
+        411.285,
+        -11.179,
+        422.659
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 7.318,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 3.4355,
+      "tool_pose_camera": {
+        "position_m": [
+          0.03192,
+          0.02716,
+          0.41588
+        ],
+        "orientation_xyzw": [
+          0.014633,
+          -0.012531,
+          -0.012066,
+          0.999742
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          417.453,
+          80.982,
+          428.901
+        ],
+        "orientation_xyzw": [
+          0.998898,
+          0.03588,
+          -0.023836,
+          -0.018613
+        ]
+      },
+      "grasp_point_base_mm": [
+        417.391,
+        -10.424,
+        420.355
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 7.983,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 3.469,
+      "tool_pose_camera": {
+        "position_m": [
+          0.03888,
+          0.02704,
+          0.41822
+        ],
+        "orientation_xyzw": [
+          0.013533,
+          0.007911,
+          -0.00727,
+          0.999851
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          424.346,
+          81.46,
+          426.409
+        ],
+        "orientation_xyzw": [
+          0.999352,
+          0.031016,
+          -0.003396,
+          -0.017951
+        ]
+      },
+      "grasp_point_base_mm": [
+        423.675,
+        -9.943,
+        417.856
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 7.854,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 3.503,
+      "tool_pose_camera": {
+        "position_m": [
+          0.04593,
+          0.0265,
+          0.4181
+        ],
+        "orientation_xyzw": [
+          0.006182,
+          0.025063,
+          -0.006309,
+          0.999647
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          431.356,
+          82.338,
+          426.381
+        ],
+        "orientation_xyzw": [
+          0.999391,
+          0.03006,
+          0.013924,
+          -0.011001
+        ]
+      },
+      "grasp_point_base_mm": [
+        430.736,
+        -9.166,
+        418.979
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 6.833,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 3.5597,
+      "tool_pose_camera": {
+        "position_m": [
+          0.05219,
+          0.02643,
+          0.41779
+        ],
+        "orientation_xyzw": [
+          0.011645,
+          0.020878,
+          -0.004296,
+          0.999705
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          437.619,
+          82.704,
+          426.555
+        ],
+        "orientation_xyzw": [
+          0.999428,
+          0.028007,
+          0.0096,
+          -0.01634
+        ]
+      },
+      "grasp_point_base_mm": [
+        436.575,
+        -8.714,
+        418.203
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 6.824,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 3.5756,
+      "tool_pose_camera": {
+        "position_m": [
+          0.05923,
+          0.02536,
+          0.418
+        ],
+        "orientation_xyzw": [
+          -0.011552,
+          0.048178,
+          -0.001695,
+          0.998771
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          444.59,
+          84.106,
+          426.205
+        ],
+        "orientation_xyzw": [
+          0.998953,
+          0.025526,
+          0.037445,
+          0.006228
+        ]
+      },
+      "grasp_point_base_mm": [
+        443.335,
+        -7.583,
+        421.772
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 7.166,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 3.6025,
+      "tool_pose_camera": {
+        "position_m": [
+          0.0667,
+          0.02471,
+          0.41932
+        ],
+        "orientation_xyzw": [
+          0.001866,
+          0.03786,
+          0.00051,
+          0.999281
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          451.99,
+          85.128,
+          424.724
+        ],
+        "orientation_xyzw": [
+          0.999347,
+          0.02323,
+          0.026796,
+          -0.006917
+        ]
+      },
+      "grasp_point_base_mm": [
+        450.268,
+        -6.41,
+        417.95
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 6.905,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 3.6359,
+      "tool_pose_camera": {
+        "position_m": [
+          0.07405,
+          0.02411,
+          0.41816
+        ],
+        "orientation_xyzw": [
+          -0.002317,
+          0.025436,
+          0.004244,
+          0.999665
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          459.323,
+          86.068,
+          425.726
+        ],
+        "orientation_xyzw": [
+          0.9997,
+          0.019604,
+          0.014456,
+          -0.002398
+        ]
+      },
+      "grasp_point_base_mm": [
+        456.774,
+        -5.515,
+        419.867
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 6.126,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 3.6698,
+      "tool_pose_camera": {
+        "position_m": [
+          0.08235,
+          0.0234,
+          0.4213
+        ],
+        "orientation_xyzw": [
+          0.001431,
+          0.041179,
+          0.006912,
+          0.999127
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          467.512,
+          87.207,
+          422.414
+        ],
+        "orientation_xyzw": [
+          0.999384,
+          0.016817,
+          0.030099,
+          -0.00649
+        ]
+      },
+      "grasp_point_base_mm": [
+        464.654,
+        -4.304,
+        415.658
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 7.244,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 3.7025,
+      "tool_pose_camera": {
+        "position_m": [
+          0.08943,
+          0.02245,
+          0.42114
+        ],
+        "orientation_xyzw": [
+          0.011571,
+          0.02844,
+          0.009705,
+          0.999481
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          474.54,
+          88.489,
+          422.424
+        ],
+        "orientation_xyzw": [
+          0.999623,
+          0.013975,
+          0.017106,
+          -0.016292
+        ]
+      },
+      "grasp_point_base_mm": [
+        471.031,
+        -2.86,
+        413.986
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 6.781,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 3.7358,
+      "tool_pose_camera": {
+        "position_m": [
+          0.09664,
+          0.02195,
+          0.42235
+        ],
+        "orientation_xyzw": [
+          0.003712,
+          0.044058,
+          0.010837,
+          0.998963
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          481.693,
+          89.339,
+          421.068
+        ],
+        "orientation_xyzw": [
+          0.999337,
+          0.012853,
+          0.032907,
+          -0.008795
+        ]
+      },
+      "grasp_point_base_mm": [
+        478.158,
+        -2.112,
+        413.843
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 7.398,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 3.7956,
+      "tool_pose_camera": {
+        "position_m": [
+          0.1037,
+          0.02087,
+          0.42333
+        ],
+        "orientation_xyzw": [
+          0.005162,
+          0.043153,
+          0.013567,
+          0.998963
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          488.666,
+          90.765,
+          419.94
+        ],
+        "orientation_xyzw": [
+          0.999386,
+          0.010111,
+          0.031957,
+          -0.010193
+        ]
+      },
+      "grasp_point_base_mm": [
+        484.626,
+        -0.644,
+        412.453
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 6.759,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 3.8144,
+      "tool_pose_camera": {
+        "position_m": [
+          0.11023,
+          0.01913,
+          0.42373
+        ],
+        "orientation_xyzw": [
+          -0.00445,
+          0.040597,
+          0.018058,
+          0.999003
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          495.097,
+          92.822,
+          419.418
+        ],
+        "orientation_xyzw": [
+          0.999545,
+          0.005739,
+          0.029612,
+          -0.000474
+        ]
+      },
+      "grasp_point_base_mm": [
+        490.175,
+        1.327,
+        413.707
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 6.961,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 3.8428,
+      "tool_pose_camera": {
+        "position_m": [
+          0.11621,
+          0.01732,
+          0.42276
+        ],
+        "orientation_xyzw": [
+          -0.011418,
+          0.055474,
+          0.023572,
+          0.998117
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          500.998,
+          94.909,
+          420.269
+        ],
+        "orientation_xyzw": [
+          0.998984,
+          0.000221,
+          0.044638,
+          0.0062
+        ]
+      },
+      "grasp_point_base_mm": [
+        495.186,
+        3.409,
+        415.572
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 7.463,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 3.8702,
+      "tool_pose_camera": {
+        "position_m": [
+          0.12134,
+          0.01593,
+          0.42168
+        ],
+        "orientation_xyzw": [
+          0.004051,
+          0.069805,
+          0.019803,
+          0.997356
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          506.079,
+          96.531,
+          421.247
+        ],
+        "orientation_xyzw": [
+          0.998227,
+          0.00374,
+          0.058618,
+          -0.009644
+        ]
+      },
+      "grasp_point_base_mm": [
+        501.228,
+        5.18,
+        413.534
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 7.3,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 3.9035,
+      "tool_pose_camera": {
+        "position_m": [
+          0.12653,
+          0.01451,
+          0.42042
+        ],
+        "orientation_xyzw": [
+          0.00496,
+          0.069584,
+          0.020603,
+          0.997351
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          511.229,
+          98.193,
+          422.408
+        ],
+        "orientation_xyzw": [
+          0.998235,
+          0.002932,
+          0.058372,
+          -0.010539
+        ]
+      },
+      "grasp_point_base_mm": [
+        506.237,
+        6.864,
+        414.526
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 7.411,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 3.9359,
+      "tool_pose_camera": {
+        "position_m": [
+          0.13248,
+          0.01291,
+          0.42188
+        ],
+        "orientation_xyzw": [
+          0.000522,
+          0.045569,
+          0.020189,
+          0.998757
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          517.059,
+          100.088,
+          420.834
+        ],
+        "orientation_xyzw": [
+          0.999385,
+          0.003528,
+          0.034458,
+          -0.005538
+        ]
+      },
+      "grasp_point_base_mm": [
+        511.819,
+        8.679,
+        414.132
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 6.742,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 3.9693,
+      "tool_pose_camera": {
+        "position_m": [
+          0.13841,
+          0.01113,
+          0.42143
+        ],
+        "orientation_xyzw": [
+          0.024139,
+          0.047098,
+          0.016938,
+          0.998455
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          522.907,
+          102.148,
+          421.169
+        ],
+        "orientation_xyzw": [
+          0.998924,
+          0.006504,
+          0.035437,
+          -0.029219
+        ]
+      },
+      "grasp_point_base_mm": [
+        518.374,
+        11.119,
+        410.155
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 7.489,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 4.0036,
+      "tool_pose_camera": {
+        "position_m": [
+          0.14415,
+          0.00961,
+          0.4211
+        ],
+        "orientation_xyzw": [
+          -0.005134,
+          0.064339,
+          0.028491,
+          0.997508
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          528.574,
+          103.939,
+          421.392
+        ],
+        "orientation_xyzw": [
+          0.998565,
+          -0.004817,
+          0.053335,
+          -0.000237
+        ]
+      },
+      "grasp_point_base_mm": [
+        521.997,
+        12.568,
+        415.369
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 7.129,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 4.0614,
+      "tool_pose_camera": {
+        "position_m": [
+          0.14953,
+          0.00804,
+          0.42028
+        ],
+        "orientation_xyzw": [
+          -0.004013,
+          0.049278,
+          0.029346,
+          0.998346
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          533.887,
+          105.757,
+          422.101
+        ],
+        "orientation_xyzw": [
+          0.999252,
+          -0.005602,
+          0.038241,
+          -0.000992
+        ]
+      },
+      "grasp_point_base_mm": [
+        526.995,
+        14.406,
+        416.123
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 8.203,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 4.0888,
+      "tool_pose_camera": {
+        "position_m": [
+          0.15525,
+          0.00559,
+          0.41981
+        ],
+        "orientation_xyzw": [
+          0.003053,
+          0.061547,
+          0.03468,
+          0.997497
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          539.488,
+          108.473,
+          422.471
+        ],
+        "orientation_xyzw": [
+          0.998637,
+          -0.011083,
+          0.050323,
+          -0.008286
+        ]
+      },
+      "grasp_point_base_mm": [
+        531.808,
+        17.299,
+        414.959
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 7.777,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 4.1071,
+      "tool_pose_camera": {
+        "position_m": [
+          0.16124,
+          0.00363,
+          0.41954
+        ],
+        "orientation_xyzw": [
+          0.009549,
+          0.0518,
+          0.03306,
+          0.998064
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          545.384,
+          110.72,
+          422.63
+        ],
+        "orientation_xyzw": [
+          0.999031,
+          -0.009481,
+          0.040425,
+          -0.014567
+        ]
+      },
+      "grasp_point_base_mm": [
+        537.911,
+        19.616,
+        414.12
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 7.997,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 4.1372,
+      "tool_pose_camera": {
+        "position_m": [
+          0.16779,
+          0.00251,
+          0.41936
+        ],
+        "orientation_xyzw": [
+          0.022304,
+          0.052349,
+          0.035365,
+          0.997753
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          551.879,
+          112.144,
+          422.674
+        ],
+        "orientation_xyzw": [
+          0.998729,
+          -0.011935,
+          0.040662,
+          -0.027304
+        ]
+      },
+      "grasp_point_base_mm": [
+        544.059,
+        21.319,
+        411.824
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 8.967,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 4.1704,
+      "tool_pose_camera": {
+        "position_m": [
+          0.17498,
+          0.00076,
+          0.41987
+        ],
+        "orientation_xyzw": [
+          0.008477,
+          0.04399,
+          0.038762,
+          0.998244
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          558.96,
+          114.246,
+          422.022
+        ],
+        "orientation_xyzw": [
+          0.999266,
+          -0.015132,
+          0.032617,
+          -0.013246
+        ]
+      },
+      "grasp_point_base_mm": [
+        550.338,
+        23.215,
+        413.824
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 8.723,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 4.2027,
+      "tool_pose_camera": {
+        "position_m": [
+          0.18255,
+          0.00099,
+          0.42028
+        ],
+        "orientation_xyzw": [
+          0.03863,
+          0.076411,
+          0.025921,
+          0.995991
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          566.523,
+          114.379,
+          421.442
+        ],
+        "orientation_xyzw": [
+          0.996938,
+          -0.002816,
+          0.064383,
+          -0.044297
+        ]
+      },
+      "grasp_point_base_mm": [
+        560.965,
+        23.841,
+        407.299
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 8.641,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 4.2362,
+      "tool_pose_camera": {
+        "position_m": [
+          0.1879,
+          -0.00081,
+          0.41702
+        ],
+        "orientation_xyzw": [
+          0.015263,
+          0.066185,
+          0.044771,
+          0.996686
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          571.857,
+          116.409,
+          424.603
+        ],
+        "orientation_xyzw": [
+          0.998068,
+          -0.021343,
+          0.054634,
+          -0.020489
+        ]
+      },
+      "grasp_point_base_mm": [
+        562.492,
+        25.62,
+        414.713
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 7.568,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 4.2709,
+      "tool_pose_camera": {
+        "position_m": [
+          0.19543,
+          -0.00271,
+          0.41722
+        ],
+        "orientation_xyzw": [
+          -0.002234,
+          0.066236,
+          0.048713,
+          0.996612
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          579.276,
+          118.667,
+          424.261
+        ],
+        "orientation_xyzw": [
+          0.998162,
+          -0.025093,
+          0.055088,
+          -0.002955
+        ]
+      },
+      "grasp_point_base_mm": [
+        569.056,
+        27.682,
+        417.517
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 8.643,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 4.3285,
+      "tool_pose_camera": {
+        "position_m": [
+          0.20249,
+          -0.00274,
+          0.41742
+        ],
+        "orientation_xyzw": [
+          0.006547,
+          0.085253,
+          0.041213,
+          0.995485
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          586.324,
+          119.045,
+          423.901
+        ],
+        "orientation_xyzw": [
+          0.997029,
+          -0.017799,
+          0.073932,
+          -0.012266
+        ]
+      },
+      "grasp_point_base_mm": [
+        577.801,
+        28.045,
+        415.266
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 8.106,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 4.3457,
+      "tool_pose_camera": {
+        "position_m": [
+          0.20605,
+          -0.00359,
+          0.41437
+        ],
+        "orientation_xyzw": [
+          -0.018313,
+          0.076564,
+          0.067204,
+          0.994629
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          589.908,
+          120.034,
+          426.885
+        ],
+        "orientation_xyzw": [
+          0.996803,
+          -0.043491,
+          0.065743,
+          0.013083
+        ]
+      },
+      "grasp_point_base_mm": [
+        576.29,
+        29.343,
+        422.67
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 8.443,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 4.3696,
+      "tool_pose_camera": {
+        "position_m": [
+          0.21134,
+          -0.00479,
+          0.413
+        ],
+        "orientation_xyzw": [
+          0.002353,
+          0.091457,
+          0.040114,
+          0.994998
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          595.16,
+          121.477,
+          428.144
+        ],
+        "orientation_xyzw": [
+          0.996601,
+          -0.016691,
+          0.080244,
+          -0.008232
+        ]
+      },
+      "grasp_point_base_mm": [
+        586.872,
+        30.395,
+        420.17
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 6.901,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 4.4039,
+      "tool_pose_camera": {
+        "position_m": [
+          0.21583,
+          -0.00584,
+          0.41423
+        ],
+        "orientation_xyzw": [
+          0.002441,
+          0.079724,
+          0.041679,
+          0.995942
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          599.564,
+          122.753,
+          426.824
+        ],
+        "orientation_xyzw": [
+          0.997453,
+          -0.018185,
+          0.068497,
+          -0.008026
+        ]
+      },
+      "grasp_point_base_mm": [
+        590.836,
+        31.696,
+        419.032
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 8.858,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 4.4373,
+      "tool_pose_camera": {
+        "position_m": [
+          0.21741,
+          -0.0063,
+          0.4126
+        ],
+        "orientation_xyzw": [
+          -0.015086,
+          0.073976,
+          0.068823,
+          0.994768
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          601.154,
+          123.272,
+          428.423
+        ],
+        "orientation_xyzw": [
+          0.996939,
+          -0.04513,
+          0.06307,
+          0.009936
+        ]
+      },
+      "grasp_point_base_mm": [
+        587.249,
+        32.651,
+        423.667
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 9.168,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 4.4696,
+      "tool_pose_camera": {
+        "position_m": [
+          0.21992,
+          -0.00788,
+          0.41317
+        ],
+        "orientation_xyzw": [
+          0.006882,
+          0.061493,
+          0.051854,
+          0.996736
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          603.574,
+          124.973,
+          427.817
+        ],
+        "orientation_xyzw": [
+          0.998271,
+          -0.028311,
+          0.050115,
+          -0.01192
+        ]
+      },
+      "grasp_point_base_mm": [
+        592.791,
+        34.184,
+        419.492
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 10.037,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 4.503,
+      "tool_pose_camera": {
+        "position_m": [
+          0.21927,
+          -0.00741,
+          0.41192
+        ],
+        "orientation_xyzw": [
+          0.013321,
+          0.092656,
+          0.024345,
+          0.995311
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          602.979,
+          124.471,
+          429.077
+        ],
+        "orientation_xyzw": [
+          0.996505,
+          -0.001046,
+          0.081242,
+          -0.0194
+        ]
+      },
+      "grasp_point_base_mm": [
+        597.718,
+        33.342,
+        419.288
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 7.776,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 4.5364,
+      "tool_pose_camera": {
+        "position_m": [
+          0.21934,
+          -0.00683,
+          0.41269
+        ],
+        "orientation_xyzw": [
+          -0.006761,
+          0.073117,
+          0.060813,
+          0.995445
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          603.055,
+          123.894,
+          428.302
+        ],
+        "orientation_xyzw": [
+          0.997379,
+          -0.037195,
+          0.062038,
+          0.001544
+        ]
+      },
+      "grasp_point_base_mm": [
+        590.674,
+        33.138,
+        422.13
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 9.385,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 4.5958,
+      "tool_pose_camera": {
+        "position_m": [
+          0.21831,
+          -0.00656,
+          0.41219
+        ],
+        "orientation_xyzw": [
+          -0.006751,
+          0.072666,
+          0.060803,
+          0.995478
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          602.056,
+          123.571,
+          428.82
+        ],
+        "orientation_xyzw": [
+          0.997408,
+          -0.037183,
+          0.061586,
+          0.001544
+        ]
+      },
+      "grasp_point_base_mm": [
+        589.672,
+        32.814,
+        422.657
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 9.24,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 4.6146,
+      "tool_pose_camera": {
+        "position_m": [
+          0.21714,
+          -0.00577,
+          0.41141
+        ],
+        "orientation_xyzw": [
+          -0.024159,
+          0.086289,
+          0.065627,
+          0.993813
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          600.936,
+          122.725,
+          429.616
+        ],
+        "orientation_xyzw": [
+          0.996081,
+          -0.04191,
+          0.075619,
+          0.01868
+        ]
+      },
+      "grasp_point_base_mm": [
+        587.628,
+        31.952,
+        426.253
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 8.682,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 4.6371,
+      "tool_pose_camera": {
+        "position_m": [
+          0.21611,
+          -0.0048,
+          0.41131
+        ],
+        "orientation_xyzw": [
+          -0.02666,
+          0.0816,
+          0.064794,
+          0.994199
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          599.956,
+          121.704,
+          429.734
+        ],
+        "orientation_xyzw": [
+          0.996406,
+          -0.041021,
+          0.070992,
+          0.021281
+        ]
+      },
+      "grasp_point_base_mm": [
+        586.73,
+        30.9,
+        426.944
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 8.752,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 4.6708,
+      "tool_pose_camera": {
+        "position_m": [
+          0.21571,
+          -0.00455,
+          0.41124
+        ],
+        "orientation_xyzw": [
+          -0.033712,
+          0.087163,
+          0.064732,
+          0.993517
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          599.578,
+          121.433,
+          429.813
+        ],
+        "orientation_xyzw": [
+          0.995813,
+          -0.04092,
+          0.076729,
+          0.0282
+        ]
+      },
+      "grasp_point_base_mm": [
+        586.323,
+        30.605,
+        428.176
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 8.073,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 4.7066,
+      "tool_pose_camera": {
+        "position_m": [
+          0.21573,
+          -0.00431,
+          0.4124
+        ],
+        "orientation_xyzw": [
+          -0.016546,
+          0.071102,
+          0.059711,
+          0.995543
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          599.576,
+          121.206,
+          428.643
+        ],
+        "orientation_xyzw": [
+          0.997469,
+          -0.035975,
+          0.060262,
+          0.01136
+        ]
+      },
+      "grasp_point_base_mm": [
+        587.284,
+        30.332,
+        424.305
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 8.8,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 4.737,
+      "tool_pose_camera": {
+        "position_m": [
+          0.21459,
+          -0.00347,
+          0.41045
+        ],
+        "orientation_xyzw": [
+          -0.032772,
+          0.085902,
+          0.061848,
+          0.993842
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          598.525,
+          120.293,
+          430.616
+        ],
+        "orientation_xyzw": [
+          0.996051,
+          -0.038035,
+          0.075454,
+          0.027257
+        ]
+      },
+      "grasp_point_base_mm": [
+        585.796,
+        29.392,
+        428.872
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 7.652,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 4.7702,
+      "tool_pose_camera": {
+        "position_m": [
+          0.21419,
+          -0.00421,
+          0.41069
+        ],
+        "orientation_xyzw": [
+          -0.019177,
+          0.07707,
+          0.0621,
+          0.994905
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          598.081,
+          121.013,
+          430.389
+        ],
+        "orientation_xyzw": [
+          0.996966,
+          -0.038375,
+          0.066288,
+          0.013877
+        ]
+      },
+      "grasp_point_base_mm": [
+        585.385,
+        30.179,
+        426.372
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 8.164,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 4.8067,
+      "tool_pose_camera": {
+        "position_m": [
+          0.21442,
+          -0.00508,
+          0.41139
+        ],
+        "orientation_xyzw": [
+          -0.009028,
+          0.062704,
+          0.058835,
+          0.996256
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          598.26,
+          121.906,
+          429.687
+        ],
+        "orientation_xyzw": [
+          0.998037,
+          -0.03513,
+          0.051682,
+          0.004034
+        ]
+      },
+      "grasp_point_base_mm": [
+        586.104,
+        31.076,
+        424.176
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 9.12,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 4.8731,
+      "tool_pose_camera": {
+        "position_m": [
+          0.21259,
+          -0.00474,
+          0.40892
+        ],
+        "orientation_xyzw": [
+          -0.001518,
+          0.07181,
+          0.05692,
+          0.995792
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          596.497,
+          121.457,
+          432.201
+        ],
+        "orientation_xyzw": [
+          0.997597,
+          -0.033348,
+          0.060619,
+          -0.003711
+        ]
+      },
+      "grasp_point_base_mm": [
+        584.857,
+        30.667,
+        425.142
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 8.028,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 4.9033,
+      "tool_pose_camera": {
+        "position_m": [
+          0.21177,
+          -0.00528,
+          0.40828
+        ],
+        "orientation_xyzw": [
+          0.005372,
+          0.09466,
+          0.028162,
+          0.995097
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          595.67,
+          121.948,
+          432.858
+        ],
+        "orientation_xyzw": [
+          0.996437,
+          -0.004788,
+          0.083423,
+          -0.011458
+        ]
+      },
+      "grasp_point_base_mm": [
+        589.641,
+        30.73,
+        424.434
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 7.265,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 4.9367,
+      "tool_pose_camera": {
+        "position_m": [
+          0.21061,
+          -0.00546,
+          0.40689
+        ],
+        "orientation_xyzw": [
+          0.000184,
+          0.094991,
+          0.029955,
+          0.995027
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          594.531,
+          122.064,
+          434.281
+        ],
+        "orientation_xyzw": [
+          0.996436,
+          -0.006525,
+          0.08387,
+          -0.006261
+        ]
+      },
+      "grasp_point_base_mm": [
+        588.113,
+        30.792,
+        426.771
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 7.415,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 4.9699,
+      "tool_pose_camera": {
+        "position_m": [
+          0.21039,
+          -0.00514,
+          0.40672
+        ],
+        "orientation_xyzw": [
+          0.003624,
+          0.098505,
+          0.029774,
+          0.994684
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          594.338,
+          121.734,
+          434.448
+        ],
+        "orientation_xyzw": [
+          0.996113,
+          -0.006405,
+          0.087306,
+          -0.009783
+        ]
+      },
+      "grasp_point_base_mm": [
+        588.046,
+        30.512,
+        426.258
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 7.22,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 5.0033,
+      "tool_pose_camera": {
+        "position_m": [
+          0.20884,
+          -0.00623,
+          0.4052
+        ],
+        "orientation_xyzw": [
+          0.000318,
+          0.084747,
+          0.04256,
+          0.995493
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          592.768,
+          122.734,
+          436.01
+        ],
+        "orientation_xyzw": [
+          0.99709,
+          -0.019073,
+          0.07357,
+          -0.006012
+        ]
+      },
+      "grasp_point_base_mm": [
+        583.922,
+        31.665,
+        428.5
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 8.379,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 5.0371,
+      "tool_pose_camera": {
+        "position_m": [
+          0.20884,
+          -0.00505,
+          0.40485
+        ],
+        "orientation_xyzw": [
+          0.000266,
+          0.102848,
+          0.029575,
+          0.994257
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          592.831,
+          121.554,
+          436.354
+        ],
+        "orientation_xyzw": [
+          0.995743,
+          -0.006198,
+          0.091733,
+          -0.006531
+        ]
+      },
+      "grasp_point_base_mm": [
+        586.587,
+        30.281,
+        428.708
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 7.304,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 5.0704,
+      "tool_pose_camera": {
+        "position_m": [
+          0.20861,
+          -0.00503,
+          0.40422
+        ],
+        "orientation_xyzw": [
+          -0.003132,
+          0.101122,
+          0.031573,
+          0.994368
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          592.622,
+          121.519,
+          436.981
+        ],
+        "orientation_xyzw": [
+          0.995896,
+          -0.008148,
+          0.09008,
+          -0.003072
+        ]
+      },
+      "grasp_point_base_mm": [
+        585.942,
+        30.228,
+        429.952
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 7.44,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 5.1324,
+      "tool_pose_camera": {
+        "position_m": [
+          0.20888,
+          -0.00525,
+          0.40467
+        ],
+        "orientation_xyzw": [
+          0.008864,
+          0.104045,
+          0.026198,
+          0.994188
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          592.867,
+          121.759,
+          436.536
+        ],
+        "orientation_xyzw": [
+          0.99557,
+          -0.002924,
+          0.092738,
+          -0.015192
+        ]
+      },
+      "grasp_point_base_mm": [
+        587.379,
+        30.579,
+        427.36
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 7.425,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 5.1494,
+      "tool_pose_camera": {
+        "position_m": [
+          0.20901,
+          -0.0046,
+          0.40444
+        ],
+        "orientation_xyzw": [
+          0.004157,
+          0.104253,
+          0.032406,
+          0.994014
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          593.029,
+          121.106,
+          436.755
+        ],
+        "orientation_xyzw": [
+          0.995567,
+          -0.009082,
+          0.093035,
+          -0.010423
+        ]
+      },
+      "grasp_point_base_mm": [
+        586.345,
+        29.932,
+        428.338
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 7.226,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 5.1704,
+      "tool_pose_camera": {
+        "position_m": [
+          0.20902,
+          -0.00477,
+          0.40495
+        ],
+        "orientation_xyzw": [
+          0.008703,
+          0.09257,
+          0.022374,
+          0.995417
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          593.027,
+          121.285,
+          436.247
+        ],
+        "orientation_xyzw": [
+          0.996581,
+          0.000978,
+          0.081274,
+          -0.014803
+        ]
+      },
+      "grasp_point_base_mm": [
+        588.066,
+        30.049,
+        427.323
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 7.382,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 5.2038,
+      "tool_pose_camera": {
+        "position_m": [
+          0.20876,
+          -0.00404,
+          0.40361
+        ],
+        "orientation_xyzw": [
+          -0.006908,
+          0.102761,
+          0.033786,
+          0.994108
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          592.826,
+          120.529,
+          437.582
+        ],
+        "orientation_xyzw": [
+          0.995723,
+          -0.010332,
+          0.091802,
+          0.000689
+        ]
+      },
+      "grasp_point_base_mm": [
+        585.709,
+        29.224,
+        431.18
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 7.451,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 5.2369,
+      "tool_pose_camera": {
+        "position_m": [
+          0.20999,
+          -0.00377,
+          0.40432
+        ],
+        "orientation_xyzw": [
+          0.008419,
+          0.095087,
+          0.030663,
+          0.994961
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          594.051,
+          120.324,
+          436.846
+        ],
+        "orientation_xyzw": [
+          0.996353,
+          -0.007326,
+          0.083768,
+          -0.014487
+        ]
+      },
+      "grasp_point_base_mm": [
+        587.612,
+        29.19,
+        427.829
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 8.02,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 5.2737,
+      "tool_pose_camera": {
+        "position_m": [
+          0.21001,
+          -0.0035,
+          0.40362
+        ],
+        "orientation_xyzw": [
+          -0.003103,
+          0.099511,
+          0.033614,
+          0.994464
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          594.102,
+          120.05,
+          437.545
+        ],
+        "orientation_xyzw": [
+          0.996023,
+          -0.01018,
+          0.088459,
+          -0.00304
+        ]
+      },
+      "grasp_point_base_mm": [
+        587.031,
+        28.789,
+        430.508
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 7.689,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 5.3058,
+      "tool_pose_camera": {
+        "position_m": [
+          0.20968,
+          -0.00179,
+          0.40228
+        ],
+        "orientation_xyzw": [
+          -0.025226,
+          0.108085,
+          0.046988,
+          0.99271
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          593.878,
+          118.318,
+          438.876
+        ],
+        "orientation_xyzw": [
+          0.994777,
+          -0.023383,
+          0.097523,
+          0.019024
+        ]
+      },
+      "grasp_point_base_mm": [
+        584.135,
+        27.094,
+        435.505
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 7.064,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 5.337,
+      "tool_pose_camera": {
+        "position_m": [
+          0.20937,
+          -0.00393,
+          0.40185
+        ],
+        "orientation_xyzw": [
+          -0.008338,
+          0.080366,
+          0.048036,
+          0.995572
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          593.477,
+          120.438,
+          439.328
+        ],
+        "orientation_xyzw": [
+          0.997288,
+          -0.024433,
+          0.069374,
+          0.002805
+        ]
+      },
+      "grasp_point_base_mm": [
+        583.486,
+        29.37,
+        433.417
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 8.36,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 5.3704,
+      "tool_pose_camera": {
+        "position_m": [
+          0.20891,
+          -0.00105,
+          0.40181
+        ],
+        "orientation_xyzw": [
+          -0.027922,
+          0.110203,
+          0.052813,
+          0.992112
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          593.155,
+          117.538,
+          439.358
+        ],
+        "orientation_xyzw": [
+          0.994353,
+          -0.029199,
+          0.099687,
+          0.021735
+        ]
+      },
+      "grasp_point_base_mm": [
+        582.329,
+        26.424,
+        436.34
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 6.863,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 5.4038,
+      "tool_pose_camera": {
+        "position_m": [
+          0.20856,
+          -0.00053,
+          0.40112
+        ],
+        "orientation_xyzw": [
+          -0.032262,
+          0.101779,
+          0.053204,
+          0.992859
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          592.855,
+          116.997,
+          440.042
+        ],
+        "orientation_xyzw": [
+          0.995034,
+          -0.029489,
+          0.09136,
+          0.026277
+        ]
+      },
+      "grasp_point_base_mm": [
+        581.821,
+        25.881,
+        437.98
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 6.785,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 5.4576,
+      "tool_pose_camera": {
+        "position_m": [
+          0.20811,
+          -0.00012,
+          0.40071
+        ],
+        "orientation_xyzw": [
+          -0.028142,
+          0.10236,
+          0.052339,
+          0.992971
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          592.431,
+          116.564,
+          440.462
+        ],
+        "orientation_xyzw": [
+          0.995114,
+          -0.02867,
+          0.091844,
+          0.022134
+        ]
+      },
+      "grasp_point_base_mm": [
+        581.62,
+        25.441,
+        437.652
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 6.913,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 5.4749,
+      "tool_pose_camera": {
+        "position_m": [
+          0.20853,
+          0.00047,
+          0.40061
+        ],
+        "orientation_xyzw": [
+          -0.035974,
+          0.096914,
+          0.055842,
+          0.993074
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          592.878,
+          115.997,
+          440.544
+        ],
+        "orientation_xyzw": [
+          0.995274,
+          -0.03206,
+          0.086572,
+          0.030132
+        ]
+      },
+      "grasp_point_base_mm": [
+        581.275,
+        24.938,
+        439.22
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 21,
+        "rigid_fit_rmse_mm": 7.569,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 5.5035,
+      "tool_pose_camera": {
+        "position_m": [
+          0.21012,
+          0.00127,
+          0.4005
+        ],
+        "orientation_xyzw": [
+          -0.033248,
+          0.09116,
+          0.067734,
+          0.992974
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          594.512,
+          115.267,
+          440.615
+        ],
+        "orientation_xyzw": [
+          0.995383,
+          -0.043956,
+          0.080707,
+          0.027676
+        ]
+      },
+      "grasp_point_base_mm": [
+        580.747,
+        24.519,
+        438.762
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 8.153,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 5.5376,
+      "tool_pose_camera": {
+        "position_m": [
+          0.21275,
+          0.00114,
+          0.39765
+        ],
+        "orientation_xyzw": [
+          -0.036269,
+          0.126918,
+          0.04665,
+          0.990152
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          597.189,
+          115.505,
+          443.412
+        ],
+        "orientation_xyzw": [
+          0.992464,
+          -0.023063,
+          0.116643,
+          0.02962
+        ]
+      },
+      "grasp_point_base_mm": [
+        587.469,
+        24.233,
+        441.69
+      ],
+      "tracking": {
+        "visible_keypoints": 21,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 6.83,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 5.5711,
+      "tool_pose_camera": {
+        "position_m": [
+          0.21602,
+          -0.00151,
+          0.39866
+        ],
+        "orientation_xyzw": [
+          -0.051754,
+          0.092932,
+          0.0845,
+          0.990729
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          600.307,
+          118.31,
+          442.347
+        ],
+        "orientation_xyzw": [
+          0.993638,
+          -0.060574,
+          0.082877,
+          0.046327
+        ]
+      },
+      "grasp_point_base_mm": [
+        583.274,
+        28.108,
+        443.578
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 17,
+        "rigid_fit_rmse_mm": 7.908,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 5.6037,
+      "tool_pose_camera": {
+        "position_m": [
+          0.21447,
+          0.00657,
+          0.4052
+        ],
+        "orientation_xyzw": [
+          -0.109676,
+          0.163335,
+          0.114236,
+          0.973778
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          598.999,
+          110.22,
+          435.771
+        ],
+        "orientation_xyzw": [
+          0.97842,
+          -0.090359,
+          0.154704,
+          0.102941
+        ]
+      },
+      "grasp_point_base_mm": [
+        575.528,
+        21.915,
+        444.683
+      ],
+      "tracking": {
+        "visible_keypoints": 19,
+        "valid_depth_points": 19,
+        "rigid_fit_rmse_mm": 8.83,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 5.6375,
+      "tool_pose_camera": {
+        "position_m": [
+          0.21358,
+          0.00613,
+          0.41925
+        ],
+        "orientation_xyzw": [
+          -0.148879,
+          0.220648,
+          0.112442,
+          0.957343
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          597.78,
+          110.724,
+          421.756
+        ],
+        "orientation_xyzw": [
+          0.962742,
+          -0.088765,
+          0.213124,
+          0.140807
+        ]
+      },
+      "grasp_point_base_mm": [
+        573.076,
+        23.419,
+        435.743
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 20,
+        "rigid_fit_rmse_mm": 5.906,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 5.7034,
+      "tool_pose_camera": {
+        "position_m": [
+          0.21407,
+          0.0029,
+          0.45007
+        ],
+        "orientation_xyzw": [
+          -0.197978,
+          0.172916,
+          0.142726,
+          0.954219
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          597.43,
+          114.215,
+          390.963
+        ],
+        "orientation_xyzw": [
+          0.960022,
+          -0.118374,
+          0.166491,
+          0.191377
+        ]
+      },
+      "grasp_point_base_mm": [
+        566.5,
+        30.917,
+        414.047
+      ],
+      "tracking": {
+        "visible_keypoints": 20,
+        "valid_depth_points": 18,
+        "rigid_fit_rmse_mm": 7.256,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 5.7259,
+      "tool_pose_camera": {
+        "position_m": [
+          0.21553,
+          0.00246,
+          0.48989
+        ],
+        "orientation_xyzw": [
+          -0.223956,
+          0.196228,
+          0.159328,
+          0.941251
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          597.979,
+          115.037,
+          351.125
+        ],
+        "orientation_xyzw": [
+          0.94782,
+          -0.135092,
+          0.190491,
+          0.217025
+        ]
+      },
+      "grasp_point_base_mm": [
+        562.992,
+        34.195,
+        376.983
+      ],
+      "tracking": {
+        "visible_keypoints": 15,
+        "valid_depth_points": 14,
+        "rigid_fit_rmse_mm": 8.328,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 5.7438,
+      "tool_pose_camera": {
+        "position_m": [
+          0.23225,
+          -0.00858,
+          0.53545
+        ],
+        "orientation_xyzw": [
+          -0.133034,
+          0.161906,
+          0.256239,
+          0.943626
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          613.143,
+          127.223,
+          305.307
+        ],
+        "orientation_xyzw": [
+          0.951759,
+          -0.23277,
+          0.153577,
+          0.128014
+        ]
+      },
+      "grasp_point_base_mm": [
+        564.946,
+        49.568,
+        313.965
+      ],
+      "tracking": {
+        "visible_keypoints": 13,
+        "valid_depth_points": 13,
+        "rigid_fit_rmse_mm": 9.141,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 5.7712,
+      "tool_pose_camera": {
+        "position_m": [
+          0.2384,
+          -0.00095,
+          0.53037
+        ],
+        "orientation_xyzw": [
+          0.005657,
+          0.195292,
+          0.214431,
+          0.957
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          619.753,
+          119.858,
+          310.186
+        ],
+        "orientation_xyzw": [
+          0.963918,
+          -0.192323,
+          0.183658,
+          -0.011943
+        ]
+      },
+      "grasp_point_base_mm": [
+        582.742,
+        37.324,
+        294.487
+      ],
+      "tracking": {
+        "visible_keypoints": 16,
+        "valid_depth_points": 16,
+        "rigid_fit_rmse_mm": 8.857,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 5.8075,
+      "tool_pose_camera": {
+        "position_m": [
+          0.2374,
+          0.0121,
+          0.51433
+        ],
+        "orientation_xyzw": [
+          -0.084015,
+          0.038321,
+          0.236578,
+          0.967214
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          619.74,
+          106.645,
+          326.125
+        ],
+        "orientation_xyzw": [
+          0.973304,
+          -0.212578,
+          0.028684,
+          0.081656
+        ]
+      },
+      "grasp_point_base_mm": [
+        575.867,
+        26.364,
+        333.761
+      ],
+      "tracking": {
+        "visible_keypoints": 18,
+        "valid_depth_points": 18,
+        "rigid_fit_rmse_mm": 7.907,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 5.8374,
+      "tool_pose_camera": {
+        "position_m": [
+          0.24627,
+          0.0268,
+          0.51427
+        ],
+        "orientation_xyzw": [
+          -0.197471,
+          0.048929,
+          0.195677,
+          0.959334
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          629.3,
+          92.383,
+          325.859
+        ],
+        "orientation_xyzw": [
+          0.965035,
+          -0.170674,
+          0.042261,
+          0.1944
+        ]
+      },
+      "grasp_point_base_mm": [
+        591.848,
+        13.095,
+        353.042
+      ],
+      "tracking": {
+        "visible_keypoints": 12,
+        "valid_depth_points": 12,
+        "rigid_fit_rmse_mm": 8.435,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 5.8711,
+      "tool_pose_camera": {
+        "position_m": [
+          0.26054,
+          0.05201,
+          0.52478
+        ],
+        "orientation_xyzw": [
+          -0.107653,
+          0.079822,
+          0.07558,
+          0.988093
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          644.516,
+          67.97,
+          314.826
+        ],
+        "orientation_xyzw": [
+          0.990876,
+          -0.05105,
+          0.071175,
+          0.102432
+        ]
+      },
+      "grasp_point_base_mm": [
+        628.421,
+        -21.638,
+        326.641
+      ],
+      "tracking": {
+        "visible_keypoints": 8,
+        "valid_depth_points": 8,
+        "rigid_fit_rmse_mm": 9.076,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 5.9067,
+      "tool_pose_camera": {
+        "position_m": [
+          0.2598,
+          0.05039,
+          0.53587
+        ],
+        "orientation_xyzw": [
+          -0.019579,
+          0.068834,
+          0.129469,
+          0.988998
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          643.454,
+          69.647,
+          303.763
+        ],
+        "orientation_xyzw": [
+          0.992584,
+          -0.105822,
+          0.057849,
+          0.015242
+        ]
+      },
+      "grasp_point_base_mm": [
+        618.559,
+        -18.611,
+        299.413
+      ],
+      "tracking": {
+        "visible_keypoints": 12,
+        "valid_depth_points": 12,
+        "rigid_fit_rmse_mm": 8.928,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 5.979,
+      "tool_pose_camera": {
+        "position_m": [
+          0.2531,
+          0.05561,
+          0.54671
+        ],
+        "orientation_xyzw": [
+          -0.304281,
+          -0.354375,
+          0.343295,
+          0.81485
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          636.779,
+          64.189,
+          293.026
+        ],
+        "orientation_xyzw": [
+          0.820138,
+          -0.318847,
+          -0.357365,
+          0.313051
+        ]
+      },
+      "grasp_point_base_mm": [
+        601.849,
+        12.459,
+        360.346
+      ],
+      "tracking": {
+        "visible_keypoints": 11,
+        "valid_depth_points": 11,
+        "rigid_fit_rmse_mm": 8.693,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 6.0043,
+      "tool_pose_camera": {
+        "position_m": [
+          0.24041,
+          0.08224,
+          0.5161
+        ],
+        "orientation_xyzw": [
+          -0.313034,
+          0.070518,
+          0.244501,
+          0.915017
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          626.05,
+          36.75,
+          323.668
+        ],
+        "orientation_xyzw": [
+          0.92262,
+          -0.219359,
+          0.066893,
+          0.310126
+        ]
+      },
+      "grasp_point_base_mm": [
+        579.543,
+        -29.192,
+        367.448
+      ],
+      "tracking": {
+        "visible_keypoints": 10,
+        "valid_depth_points": 10,
+        "rigid_fit_rmse_mm": 9.588,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 6.0383,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25313,
+          0.10838,
+          0.53459
+        ],
+        "orientation_xyzw": [
+          -0.093245,
+          0.148425,
+          0.144261,
+          0.973891
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          639.592,
+          11.388,
+          304.674
+        ],
+        "orientation_xyzw": [
+          0.979019,
+          -0.120489,
+          0.139279,
+          0.087203
+        ]
+      },
+      "grasp_point_base_mm": [
+        611.259,
+        -75.75,
+        310.361
+      ],
+      "tracking": {
+        "visible_keypoints": 8,
+        "valid_depth_points": 8,
+        "rigid_fit_rmse_mm": 5.845,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 6.0711,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25007,
+          0.11146,
+          0.52817
+        ],
+        "orientation_xyzw": [
+          -0.16841,
+          0.075881,
+          0.193054,
+          0.963644
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          636.828,
+          8.122,
+          311.136
+        ],
+        "orientation_xyzw": [
+          0.969457,
+          -0.168382,
+          0.068471,
+          0.164657
+        ]
+      },
+      "grasp_point_base_mm": [
+        599.441,
+        -73.068,
+        332.078
+      ],
+      "tracking": {
+        "visible_keypoints": 8,
+        "valid_depth_points": 8,
+        "rigid_fit_rmse_mm": 10.299,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 6.1044,
+      "tool_pose_camera": {
+        "position_m": [
+          0.23882,
+          0.08229,
+          0.5336
+        ],
+        "orientation_xyzw": [
+          -0.182937,
+          -0.050175,
+          0.611454,
+          0.768206
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          624.082,
+          36.757,
+          306.216
+        ],
+        "orientation_xyzw": [
+          0.782775,
+          -0.590627,
+          -0.056778,
+          0.187616
+        ]
+      },
+      "grasp_point_base_mm": [
+        537.976,
+        20.311,
+        333.484
+      ],
+      "tracking": {
+        "visible_keypoints": 8,
+        "valid_depth_points": 8,
+        "rigid_fit_rmse_mm": 6.076,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 6.1374,
+      "tool_pose_camera": {
+        "position_m": [
+          0.29886,
+          0.12362,
+          0.53052
+        ],
+        "orientation_xyzw": [
+          0.012434,
+          0.564876,
+          -0.048513,
+          0.823655
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          686.085,
+          -1.666,
+          307.614
+        ],
+        "orientation_xyzw": [
+          0.82837,
+          0.065726,
+          0.555508,
+          -0.029905
+        ]
+      },
+      "grasp_point_base_mm": [
+        701.571,
+        -91.976,
+        301.923
+      ],
+      "tracking": {
+        "visible_keypoints": 7,
+        "valid_depth_points": 7,
+        "rigid_fit_rmse_mm": 9.808,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 6.1709,
+      "tool_pose_camera": {
+        "position_m": [
+          0.30314,
+          0.10217,
+          0.56533
+        ],
+        "orientation_xyzw": [
+          0.394788,
+          0.366588,
+          0.014542,
+          0.842345
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          688.555,
+          20.228,
+          272.909
+        ],
+        "orientation_xyzw": [
+          0.84479,
+          -0.000246,
+          0.347672,
+          -0.40676
+        ]
+      },
+      "grasp_point_base_mm": [
+        712.712,
+        -35.531,
+        204.093
+      ],
+      "tracking": {
+        "visible_keypoints": 7,
+        "valid_depth_points": 7,
+        "rigid_fit_rmse_mm": 9.847,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 6.2309,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25667,
+          0.10377,
+          0.53917
+        ],
+        "orientation_xyzw": [
+          -0.161428,
+          0.076168,
+          0.601103,
+          0.778983
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          642.812,
+          16.205,
+          300.066
+        ],
+        "orientation_xyzw": [
+          0.794602,
+          -0.580783,
+          0.068929,
+          0.162932
+        ]
+      },
+      "grasp_point_base_mm": [
+        553.953,
+        -4.813,
+        309.578
+      ],
+      "tracking": {
+        "visible_keypoints": 8,
+        "valid_depth_points": 8,
+        "rigid_fit_rmse_mm": 7.455,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 6.2478,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25735,
+          0.10507,
+          0.53806
+        ],
+        "orientation_xyzw": [
+          -0.168707,
+          0.067654,
+          0.601437,
+          0.777968
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          643.574,
+          14.93,
+          301.15
+        ],
+        "orientation_xyzw": [
+          0.793532,
+          -0.581026,
+          0.060602,
+          0.17042
+        ]
+      },
+      "grasp_point_base_mm": [
+        554.832,
+        -5.585,
+        312.643
+      ],
+      "tracking": {
+        "visible_keypoints": 9,
+        "valid_depth_points": 9,
+        "rigid_fit_rmse_mm": 6.611,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 6.2745,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25775,
+          0.10487,
+          0.53757
+        ],
+        "orientation_xyzw": [
+          -0.176623,
+          0.044283,
+          0.598469,
+          0.780178
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          643.974,
+          15.14,
+          301.63
+        ],
+        "orientation_xyzw": [
+          0.795446,
+          -0.577822,
+          0.037418,
+          0.17885
+        ]
+      },
+      "grasp_point_base_mm": [
+        555.844,
+        -5.418,
+        317.077
+      ],
+      "tracking": {
+        "visible_keypoints": 10,
+        "valid_depth_points": 10,
+        "rigid_fit_rmse_mm": 5.791,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 6.3081,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25817,
+          0.10585,
+          0.53774
+        ],
+        "orientation_xyzw": [
+          -0.169217,
+          0.086243,
+          0.587374,
+          0.786714
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          644.441,
+          14.183,
+          301.445
+        ],
+        "orientation_xyzw": [
+          0.802145,
+          -0.56683,
+          0.079159,
+          0.170293
+        ]
+      },
+      "grasp_point_base_mm": [
+        556.306,
+        -9.556,
+        311.286
+      ],
+      "tracking": {
+        "visible_keypoints": 11,
+        "valid_depth_points": 11,
+        "rigid_fit_rmse_mm": 6.745,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 6.3375,
+      "tool_pose_camera": {
+        "position_m": [
+          0.2582,
+          0.10566,
+          0.53717
+        ],
+        "orientation_xyzw": [
+          -0.17952,
+          0.062159,
+          0.589233,
+          0.785311
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          644.476,
+          14.371,
+          302.017
+        ],
+        "orientation_xyzw": [
+          0.800565,
+          -0.568509,
+          0.055338,
+          0.181195
+        ]
+      },
+      "grasp_point_base_mm": [
+        556.602,
+        -8.217,
+        316.023
+      ],
+      "tracking": {
+        "visible_keypoints": 11,
+        "valid_depth_points": 11,
+        "rigid_fit_rmse_mm": 5.936,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 6.3711,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25807,
+          0.10554,
+          0.53723
+        ],
+        "orientation_xyzw": [
+          -0.168051,
+          0.058922,
+          0.580068,
+          0.794864
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          644.334,
+          14.487,
+          301.953
+        ],
+        "orientation_xyzw": [
+          0.809811,
+          -0.559231,
+          0.051761,
+          0.169667
+        ]
+      },
+      "grasp_point_base_mm": [
+        557.025,
+        -10.659,
+        315.103
+      ],
+      "tracking": {
+        "visible_keypoints": 12,
+        "valid_depth_points": 12,
+        "rigid_fit_rmse_mm": 5.633,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 6.4044,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25836,
+          0.10675,
+          0.5376
+        ],
+        "orientation_xyzw": [
+          -0.159705,
+          0.082385,
+          0.571625,
+          0.800595
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          644.673,
+          13.292,
+          301.574
+        ],
+        "orientation_xyzw": [
+          0.815562,
+          -0.550843,
+          0.074988,
+          0.160646
+        ]
+      },
+      "grasp_point_base_mm": [
+        557.621,
+        -14.251,
+        311.135
+      ],
+      "tracking": {
+        "visible_keypoints": 12,
+        "valid_depth_points": 12,
+        "rigid_fit_rmse_mm": 6.299,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 6.4376,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25759,
+          0.10591,
+          0.53791
+        ],
+        "orientation_xyzw": [
+          -0.178228,
+          0.059328,
+          0.586066,
+          0.788189
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          643.862,
+          14.094,
+          301.282
+        ],
+        "orientation_xyzw": [
+          0.803329,
+          -0.565277,
+          0.052459,
+          0.179925
+        ]
+      },
+      "grasp_point_base_mm": [
+        556.225,
+        -9.228,
+        315.559
+      ],
+      "tracking": {
+        "visible_keypoints": 12,
+        "valid_depth_points": 12,
+        "rigid_fit_rmse_mm": 5.886,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 6.4708,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25976,
+          0.1078,
+          0.53823
+        ],
+        "orientation_xyzw": [
+          -0.159596,
+          0.090074,
+          0.546981,
+          0.81684
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          646.107,
+          12.316,
+          300.896
+        ],
+        "orientation_xyzw": [
+          0.831296,
+          -0.525853,
+          0.082595,
+          0.160014
+        ]
+      },
+      "grasp_point_base_mm": [
+        560.857,
+        -20.396,
+        310.405
+      ],
+      "tracking": {
+        "visible_keypoints": 12,
+        "valid_depth_points": 12,
+        "rigid_fit_rmse_mm": 5.95,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 6.5323,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25923,
+          0.10776,
+          0.5378
+        ],
+        "orientation_xyzw": [
+          -0.165777,
+          0.072374,
+          0.545036,
+          0.818667
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          645.582,
+          12.332,
+          301.337
+        ],
+        "orientation_xyzw": [
+          0.832906,
+          -0.523723,
+          0.065037,
+          0.166588
+        ]
+      },
+      "grasp_point_base_mm": [
+        560.69,
+        -20.34,
+        313.748
+      ],
+      "tracking": {
+        "visible_keypoints": 12,
+        "valid_depth_points": 12,
+        "rigid_fit_rmse_mm": 5.434,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 6.5481,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25928,
+          0.10837,
+          0.53775
+        ],
+        "orientation_xyzw": [
+          -0.166501,
+          0.074145,
+          0.541326,
+          0.82082
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          645.661,
+          11.723,
+          301.382
+        ],
+        "orientation_xyzw": [
+          0.834993,
+          -0.519962,
+          0.066817,
+          0.167219
+        ]
+      },
+      "grasp_point_base_mm": [
+        561.055,
+        -21.674,
+        313.815
+      ],
+      "tracking": {
+        "visible_keypoints": 12,
+        "valid_depth_points": 12,
+        "rigid_fit_rmse_mm": 5.344,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 6.5745,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25948,
+          0.10857,
+          0.53797
+        ],
+        "orientation_xyzw": [
+          -0.174022,
+          0.070689,
+          0.540396,
+          0.820178
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          645.871,
+          11.532,
+          301.162
+        ],
+        "orientation_xyzw": [
+          0.834321,
+          -0.518951,
+          0.063552,
+          0.174813
+        ]
+      },
+      "grasp_point_base_mm": [
+        561.408,
+        -21.644,
+        315.066
+      ],
+      "tracking": {
+        "visible_keypoints": 12,
+        "valid_depth_points": 12,
+        "rigid_fit_rmse_mm": 5.237,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 6.6044,
+      "tool_pose_camera": {
+        "position_m": [
+          0.26019,
+          0.10983,
+          0.53858
+        ],
+        "orientation_xyzw": [
+          -0.150408,
+          0.095099,
+          0.515202,
+          0.838391
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          646.625,
+          10.311,
+          300.527
+        ],
+        "orientation_xyzw": [
+          0.852096,
+          -0.493691,
+          0.087292,
+          0.15027
+        ]
+      },
+      "grasp_point_base_mm": [
+        564.167,
+        -29.1,
+        309.218
+      ],
+      "tracking": {
+        "visible_keypoints": 12,
+        "valid_depth_points": 12,
+        "rigid_fit_rmse_mm": 5.543,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 6.6376,
+      "tool_pose_camera": {
+        "position_m": [
+          0.26001,
+          0.10984,
+          0.5381
+        ],
+        "orientation_xyzw": [
+          -0.1456,
+          0.093971,
+          0.513094,
+          0.840658
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          646.458,
+          10.294,
+          301.011
+        ],
+        "orientation_xyzw": [
+          0.854279,
+          -0.491577,
+          0.086033,
+          0.145457
+        ]
+      },
+      "grasp_point_base_mm": [
+        564.234,
+        -29.712,
+        309.185
+      ],
+      "tracking": {
+        "visible_keypoints": 12,
+        "valid_depth_points": 12,
+        "rigid_fit_rmse_mm": 5.613,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 6.671,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25999,
+          0.11009,
+          0.53838
+        ],
+        "orientation_xyzw": [
+          -0.153824,
+          0.116568,
+          0.515465,
+          0.834893
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          646.441,
+          10.037,
+          300.727
+        ],
+        "orientation_xyzw": [
+          0.848856,
+          -0.49409,
+          0.108873,
+          0.153188
+        ]
+      },
+      "grasp_point_base_mm": [
+        563.796,
+        -29.336,
+        307.634
+      ],
+      "tracking": {
+        "visible_keypoints": 12,
+        "valid_depth_points": 12,
+        "rigid_fit_rmse_mm": 6.079,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 6.7083,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25929,
+          0.10981,
+          0.53814
+        ],
+        "orientation_xyzw": [
+          -0.159367,
+          0.082517,
+          0.519954,
+          0.835129
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          645.734,
+          10.286,
+          300.985
+        ],
+        "orientation_xyzw": [
+          0.848848,
+          -0.498369,
+          0.074945,
+          0.159592
+        ]
+      },
+      "grasp_point_base_mm": [
+        562.917,
+        -27.722,
+        312.162
+      ],
+      "tracking": {
+        "visible_keypoints": 12,
+        "valid_depth_points": 12,
+        "rigid_fit_rmse_mm": 5.199,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 6.7382,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25887,
+          0.10874,
+          0.5381
+        ],
+        "orientation_xyzw": [
+          -0.154837,
+          0.096373,
+          0.531455,
+          0.82722
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          645.262,
+          11.335,
+          301.046
+        ],
+        "orientation_xyzw": [
+          0.84135,
+          -0.510162,
+          0.088727,
+          0.154892
+        ]
+      },
+      "grasp_point_base_mm": [
+        561.288,
+        -24.742,
+        309.709
+      ],
+      "tracking": {
+        "visible_keypoints": 12,
+        "valid_depth_points": 12,
+        "rigid_fit_rmse_mm": 4.77,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 6.793,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25857,
+          0.10865,
+          0.53862
+        ],
+        "orientation_xyzw": [
+          -0.163399,
+          0.103855,
+          0.538953,
+          0.819783
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          644.953,
+          11.411,
+          300.534
+        ],
+        "orientation_xyzw": [
+          0.834213,
+          -0.517773,
+          0.096462,
+          0.163385
+        ]
+      },
+      "grasp_point_base_mm": [
+        560.235,
+        -22.845,
+        309.335
+      ],
+      "tracking": {
+        "visible_keypoints": 12,
+        "valid_depth_points": 12,
+        "rigid_fit_rmse_mm": 4.757,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 6.8248,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25828,
+          0.10864,
+          0.53893
+        ],
+        "orientation_xyzw": [
+          -0.169124,
+          0.115171,
+          0.540632,
+          0.815996
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          644.656,
+          11.413,
+          300.221
+        ],
+        "orientation_xyzw": [
+          0.830616,
+          -0.519525,
+          0.107947,
+          0.168872
+        ]
+      },
+      "grasp_point_base_mm": [
+        559.678,
+        -22.32,
+        308.515
+      ],
+      "tracking": {
+        "visible_keypoints": 12,
+        "valid_depth_points": 12,
+        "rigid_fit_rmse_mm": 5.106,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 6.841,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25713,
+          0.10906,
+          0.53797
+        ],
+        "orientation_xyzw": [
+          -0.162151,
+          0.092955,
+          0.532582,
+          0.825483
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          643.544,
+          10.929,
+          301.203
+        ],
+        "orientation_xyzw": [
+          0.839634,
+          -0.511236,
+          0.0855,
+          0.162305
+        ]
+      },
+      "grasp_point_base_mm": [
+        559.476,
+        -24.565,
+        311.245
+      ],
+      "tracking": {
+        "visible_keypoints": 12,
+        "valid_depth_points": 12,
+        "rigid_fit_rmse_mm": 4.21,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 6.8711,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25756,
+          0.1094,
+          0.53807
+        ],
+        "orientation_xyzw": [
+          -0.157385,
+          0.104456,
+          0.521375,
+          0.832158
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          643.99,
+          10.612,
+          301.098
+        ],
+        "orientation_xyzw": [
+          0.846145,
+          -0.499973,
+          0.096856,
+          0.157114
+        ]
+      },
+      "grasp_point_base_mm": [
+        560.848,
+        -27.378,
+        309.6
+      ],
+      "tracking": {
+        "visible_keypoints": 12,
+        "valid_depth_points": 12,
+        "rigid_fit_rmse_mm": 4.204,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 6.9049,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25665,
+          0.10912,
+          0.53765
+        ],
+        "orientation_xyzw": [
+          -0.172193,
+          0.100479,
+          0.528123,
+          0.825433
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          643.074,
+          10.844,
+          301.537
+        ],
+        "orientation_xyzw": [
+          0.839601,
+          -0.5067,
+          0.093281,
+          0.172114
+        ]
+      },
+      "grasp_point_base_mm": [
+        559.291,
+        -25.096,
+        312.349
+      ],
+      "tracking": {
+        "visible_keypoints": 12,
+        "valid_depth_points": 12,
+        "rigid_fit_rmse_mm": 3.943,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 6.9382,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25548,
+          0.10977,
+          0.53651
+        ],
+        "orientation_xyzw": [
+          -0.158912,
+          0.075258,
+          0.512655,
+          0.840398
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          641.964,
+          10.133,
+          302.699
+        ],
+        "orientation_xyzw": [
+          0.853858,
+          -0.490921,
+          0.06765,
+          0.159209
+        ]
+      },
+      "grasp_point_base_mm": [
+        559.918,
+        -29.24,
+        314.798
+      ],
+      "tracking": {
+        "visible_keypoints": 12,
+        "valid_depth_points": 12,
+        "rigid_fit_rmse_mm": 3.739,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 6.9714,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25598,
+          0.11032,
+          0.53791
+        ],
+        "orientation_xyzw": [
+          -0.161178,
+          0.116491,
+          0.51518,
+          0.833691
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          642.461,
+          9.615,
+          301.28
+        ],
+        "orientation_xyzw": [
+          0.847677,
+          -0.493752,
+          0.108986,
+          0.160543
+        ]
+      },
+      "grasp_point_base_mm": [
+        559.783,
+        -29.482,
+        309.27
+      ],
+      "tracking": {
+        "visible_keypoints": 12,
+        "valid_depth_points": 12,
+        "rigid_fit_rmse_mm": 4.545,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 7.0046,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25611,
+          0.10903,
+          0.53779
+        ],
+        "orientation_xyzw": [
+          -0.167042,
+          0.108971,
+          0.523446,
+          0.828388
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          642.528,
+          10.906,
+          301.412
+        ],
+        "orientation_xyzw": [
+          0.842515,
+          -0.502046,
+          0.101634,
+          0.166698
+        ]
+      },
+      "grasp_point_base_mm": [
+        559.105,
+        -26.266,
+        310.743
+      ],
+      "tracking": {
+        "visible_keypoints": 12,
+        "valid_depth_points": 12,
+        "rigid_fit_rmse_mm": 4.376,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 7.0632,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25579,
+          0.10914,
+          0.53783
+        ],
+        "orientation_xyzw": [
+          -0.164156,
+          0.100138,
+          0.521018,
+          0.831604
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          642.219,
+          10.789,
+          301.376
+        ],
+        "orientation_xyzw": [
+          0.845563,
+          -0.499537,
+          0.092709,
+          0.163984
+        ]
+      },
+      "grasp_point_base_mm": [
+        559.112,
+        -26.924,
+        311.328
+      ],
+      "tracking": {
+        "visible_keypoints": 12,
+        "valid_depth_points": 12,
+        "rigid_fit_rmse_mm": 4.181,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 7.082,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25546,
+          0.10962,
+          0.53746
+        ],
+        "orientation_xyzw": [
+          -0.1746,
+          0.103001,
+          0.521033,
+          0.829114
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          641.92,
+          10.285,
+          301.752
+        ],
+        "orientation_xyzw": [
+          0.84315,
+          -0.499508,
+          0.095849,
+          0.174366
+        ]
+      },
+      "grasp_point_base_mm": [
+        558.739,
+        -26.929,
+        312.894
+      ],
+      "tracking": {
+        "visible_keypoints": 12,
+        "valid_depth_points": 12,
+        "rigid_fit_rmse_mm": 4.226,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 7.1048,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25467,
+          0.10906,
+          0.53674
+        ],
+        "orientation_xyzw": [
+          -0.195768,
+          0.101035,
+          0.534525,
+          0.815935
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          641.118,
+          10.806,
+          302.493
+        ],
+        "orientation_xyzw": [
+          0.830364,
+          -0.51307,
+          0.094479,
+          0.195778
+        ]
+      },
+      "grasp_point_base_mm": [
+        556.723,
+        -22.581,
+        316.312
+      ],
+      "tracking": {
+        "visible_keypoints": 12,
+        "valid_depth_points": 12,
+        "rigid_fit_rmse_mm": 4.178,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 7.1381,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25549,
+          0.11013,
+          0.53734
+        ],
+        "orientation_xyzw": [
+          -0.176252,
+          0.109499,
+          0.512259,
+          0.833388
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          641.971,
+          9.779,
+          301.864
+        ],
+        "orientation_xyzw": [
+          0.84729,
+          -0.490644,
+          0.102373,
+          0.175748
+        ]
+      },
+      "grasp_point_base_mm": [
+        559.529,
+        -29.082,
+        312.877
+      ],
+      "tracking": {
+        "visible_keypoints": 12,
+        "valid_depth_points": 12,
+        "rigid_fit_rmse_mm": 4.418,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 7.1714,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25493,
+          0.11008,
+          0.53617
+        ],
+        "orientation_xyzw": [
+          -0.173383,
+          0.106338,
+          0.50611,
+          0.838143
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          641.442,
+          9.787,
+          303.048
+        ],
+        "orientation_xyzw": [
+          0.851849,
+          -0.484402,
+          0.099118,
+          0.172868
+        ]
+      },
+      "grasp_point_base_mm": [
+        559.637,
+        -30.358,
+        314.207
+      ],
+      "tracking": {
+        "visible_keypoints": 12,
+        "valid_depth_points": 12,
+        "rigid_fit_rmse_mm": 4.306,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 7.2047,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25481,
+          0.11029,
+          0.5369
+        ],
+        "orientation_xyzw": [
+          -0.186888,
+          0.109369,
+          0.511332,
+          0.831655
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          641.317,
+          9.585,
+          302.315
+        ],
+        "orientation_xyzw": [
+          0.845579,
+          -0.489641,
+          0.102521,
+          0.18638
+        ]
+      },
+      "grasp_point_base_mm": [
+        558.914,
+        -28.878,
+        314.9
+      ],
+      "tracking": {
+        "visible_keypoints": 12,
+        "valid_depth_points": 12,
+        "rigid_fit_rmse_mm": 4.309,
+        "valid": true
+      }
+    },
+    {
+      "time_sec": 7.2388,
+      "tool_pose_camera": {
+        "position_m": [
+          0.25479,
+          0.11081,
+          0.53592
+        ],
+        "orientation_xyzw": [
+          -0.184919,
+          0.091956,
+          0.497497,
+          0.842523
+        ]
+      },
+      "tool_pose_base": {
+        "position_mm": [
+          641.34,
+          9.05,
+          303.289
+        ],
+        "orientation_xyzw": [
+          0.855911,
+          -0.475501,
+          0.085005,
+          0.184632
+        ]
+      },
+      "grasp_point_base_mm": [
+        560.526,
+        -31.975,
+        317.919
+      ],
+      "tracking": {
+        "visible_keypoints": 12,
+        "valid_depth_points": 12,
+        "rigid_fit_rmse_mm": 3.961,
+        "valid": true
+      }
+    }
+  ]
+}

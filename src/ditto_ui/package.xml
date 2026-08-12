@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>ditto_ui</name>
+  <version>0.1.0</version>
+  <description>
+    Ditto Pendant UI - ditto_system 파이프라인을 조작하는 티칭펜던트 스타일 웹 UI.
+    FastAPI 백엔드(:8010) + 빌드 스텝 없는 정적 프론트. rclpy를 직접 쓰지 않고
+    ditto_system 노드를 subprocess로 실행하고 .runtime/* 파일로 상태를 관찰한다.
+  </description>
+  <maintainer email="rokey4090@todo.todo">rokey4090</maintainer>
+  <license>TODO: License declaration</license>
+
+  <!-- 런타임에 'ros2 run ditto_system <exe>'를 subprocess로 호출한다 (import 하지 않음) -->
+  <exec_depend>ditto_system</exec_depend>
+
+  <test_depend>ament_copyright</test_depend>
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

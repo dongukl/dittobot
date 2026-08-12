@@ -1,0 +1,157 @@
+================================================================
+ Dittobot 실행 명령어 (순서대로)
+ 워크스페이스: ~/Desktop/ditto_ws
+================================================================
+
+[0] 공통 준비 (모든 터미널에서 먼저 실행)
+----------------------------------------------------------------
+source /opt/ros/humble/setup.bash
+source ~/cobot_ws/install/setup.bash        # DSR_ROBOT2 / voice_processing
+cd ~/Desktop/ditto_ws
+source install/setup.bash
+
+# 코드 수정 후에는 재빌드:
+colcon build --packages-select ditto_system
+source install/setup.bash
+
+
+================================================================
+ PIPELINE A — 사람 시연을 Skill로 만들기
+================================================================
+
+[A-1] 로봇 브링업 (별도 터미널, 로봇 전원/네트워크 연결 후)
+----------------------------------------------------------------
+ros2 launch dsr_bringup2 dsr_bringup2_rviz.launch.py mode:=real host:=192.168.1.100 port:=12345 model:=m0609
+  # (기존에 쓰던 브링업 명령 그대로. 로봇 없이 카메라만 테스트하려면 생략)
+
+[A-2] 사람 시연 녹화 (터미널에서 파일명/Task/Tool/Target 입력)
+----------------------------------------------------------------
+ros2 run ditto_system record_trajectory
+  # 입력 예 1) 파일명: hammering_wall_01 / Task: Hammering / Tool: hammer / Target: wall
+  # 입력 예 2) 파일명: brushing_table_01 / Task: Brushing  / Tool: brush  / Target: table
+  # 입력 예 3) 파일명: hammer_bring_01   / Task: Bring     / Tool: hammer / Target: human
+  #
+  # 동작: 도구를 카메라에 보여주고 -> 엄지+검지로 잡으면 자동으로 기록 시작
+  #       -> 시연 -> 손을 펴면 기록 종료 + 품질 검사 + 자동 스무딩
+  # ESC 종료, 'r' 리셋
+  #
+  # 로봇 없이 카메라만 테스트:
+ros2 run ditto_system record_trajectory --no-robot
+
+[A-3] 스무딩 (A-2에서 자동 실행됨. 수동으로 다시 할 때만)
+----------------------------------------------------------------
+ros2 run ditto_system smooth_trajectory src/ditto_system/skills/raw/hammering_wall_01.json
+  # 출력: skills/smooth/hammering_wall_01_smoothed.json + 비교 플롯
+  # 반드시 확인: "reversal N->N" 으로 방향 반전(Strike/왕복)이 보존됐는지
+
+[A-4] 좌표 검증 (로봇에 보내기 전 안전 확인)
+----------------------------------------------------------------
+ros2 run ditto_system verify_trajectory src/ditto_system/skills/smooth/hammering_wall_01_smoothed.json
+
+[A-5] ★ Dense Replay Baseline (Skill 생성 전에 반드시 먼저!)
+----------------------------------------------------------------
+# 사람 시연을 로봇이 그대로 따라가는지 검증하는 단계.
+# 이게 성공해야 Skill Generation을 신뢰할 수 있다.
+
+# 1) 먼저 dry-run으로 waypoint/속도 안전 확인 (로봇 안 움직임):
+ros2 run ditto_system dense_replay src/ditto_system/skills/smooth/hammering_wall_01_smoothed.json --dry-run --time-scale 3.0
+
+# 2) 통과하면 실제 실행 (yes 입력 필요):
+ros2 run ditto_system dense_replay src/ditto_system/skills/smooth/hammering_wall_01_smoothed.json --time-scale 3.0
+  # 속도 경고가 나오면 --time-scale 값을 키울 것 (사람 대비 감속 배율)
+  # orientation 없이 위치만 재현: --fixed-orientation 추가
+
+[A-6] Skill 생성 (Segmentation + Primitive Fitting + Fidelity 검사)
+----------------------------------------------------------------
+ros2 run ditto_system segment_trajectory src/ditto_system/skills/smooth/hammering_wall_01_smoothed.json
+  # 출력: skills/canonical/hammering_wall_01_skill.json
+  # 확인: fidelity PASS + reversal 보존 + 세그먼트 구성(raise/strike/retract 등)
+  # SKILL_FIDELITY_FAILED가 뜨면 스킬이 저장되지 않음 (시연 품질 확인)
+
+[A-7] 등록된 Skill 목록 확인
+----------------------------------------------------------------
+ros2 run ditto_system skill_registry
+
+
+================================================================
+ PIPELINE B — 자연어 명령으로 Skill 실행
+================================================================
+
+[B-1] 로봇 브링업 (A-1과 동일, 이미 켜져 있으면 생략)
+
+[B-2] 음성 노드 (별도 터미널) — Hello Rokey + STT + LLM Intent
+----------------------------------------------------------------
+ros2 run ditto_system get_keyword
+  # "Hello Rokey" 웨이크워드 대기 -> 녹음 -> Whisper STT -> intent 추출
+  # (resource/.env 에 OPENAI_API_KEY 필요)
+
+[B-3] Task Executor (별도 터미널) — 메인 실행기
+----------------------------------------------------------------
+ros2 run ditto_system task_executor
+  # 음성 루프: "Hello Rokey" -> 명령
+  #   "망치 가져와"  -> Bring(hammer)  : 픽업 -> 맞아/아니야 -> 손 접근(5cm)
+  #                                       -> 주먹 감지 -> 전달 -> 홈
+  #   "망치질 해줘"  -> Hammering      : 픽업 -> 맞아/아니야 -> 손 따라감(5cm)
+  #                                       -> 검지 포인팅 -> 그 위치에 시연 궤적 실행
+  #                                       -> 도구 원위치 -> 홈
+  #   "솔질 해줘"    -> Brushing       : 위와 동일 (brushing skill)
+  #
+  # 도구 확인: 잡고 든 상태에서 "맞아" -> 진행 / "아니야" -> 원위치 후 재탐색(최대 3회)
+
+# 음성 없이 단일 태스크 디버그 실행:
+ros2 run ditto_system task_executor --task hammering --tool hammer
+ros2 run ditto_system task_executor --task brushing  --tool brush
+ros2 run ditto_system task_executor --task bring     --tool hammer
+
+
+================================================================
+ PIPELINE C — 펜던트 UI (ditto_ui)
+================================================================
+
+[C-1] UI 서버 실행 (별도 터미널)
+----------------------------------------------------------------
+colcon build --packages-select ditto_ui   # 최초 1회 (web/ 수정은 재빌드 불필요)
+source install/setup.bash
+ros2 run ditto_ui ui_server
+  # http://127.0.0.1:8010/ 접속
+  # 태블릿 등 외부에서 접속하려면: ros2 run ditto_ui ui_server --host 0.0.0.0
+  #   (조그/실행 엔드포인트에 인증이 없으므로 신뢰된 망에서만 사용할 것)
+
+  화면 7개:
+    Home            선택 스킬 실행 · 워크셀 타일 · 작업현황(run_log.jsonl)
+    Workcell Manager 로봇/엔드이펙터/도구/주변장치 구성 조회
+    Task Builder    canonical 스킬을 순서 시퀀스로 조립 -> .runtime/tasks/*.json
+    Task Writer     A-2~A-6(녹화->스무딩->검증->dry-run->스킬화)을 5스텝 UI로
+    상태 Status     frame.jpg · phase 타임라인 · 음성 · 프로세스 로그
+    조그 Jog        안전 3체크 -> 6축 ±(1°/5°/10°)  ※ jog_server를 UI가 직접 띄움
+    설정 Settings   ROS 도메인/DDS/로봇 접속 (.runtime/ui_config.json에 저장)
+
+[C-2] 로봇 점유 규칙 (중요)
+----------------------------------------------------------------
+  record_trajectory / dense_replay / task_executor / jog_server 는
+  같은 로봇·카메라·그리퍼를 쓰므로 UI가 "로봇 슬롯" 하나로 상호배타 관리한다.
+  하나가 실행 중이면 다른 요청은 409로 거부되고, 상단 STOP 버튼이
+  SIGINT -> SIGTERM -> SIGKILL 순으로 정리한다.
+
+  ※ UI에서 실행하면 dense_replay의 터미널 'yes' 확인이 건너뛰어진다
+    (stdin이 tty가 아니라서). 대신 UI가 dry-run 통과 + 확인 모달을 요구한다.
+
+[C-3] 문제 해결
+----------------------------------------------------------------
+  - 조인트 값이 안 보임      -> 조그 화면에서 "서버 시작" (jog_server가 떠야 읽힘)
+  - 설정 화면 진단(Diagnostics)에서 ros2 노드/소싱 상태를 한 번에 확인
+  - 도메인/인터페이스 기본값: ROS_DOMAIN_ID=78, enp3s0 (설정 화면에서 변경)
+
+
+================================================================
+ 참고 / 문제 해결
+================================================================
+- 데이터 경로: ~/Desktop/ditto_ws/src/ditto_system/skills/
+    raw/       시연 원본 (dittobot_demo_v2)
+    smooth/    필터링된 dense 궤적
+    canonical/ 최종 Skill JSON (task_executor가 여기서 자동 선택)
+- 워크스페이스 위치를 옮기면: export DITTO_WS=<새 경로>
+- 마이크 웨이크워드 모델: hello_rokey (voice_processing 패키지)
+- Doosan API 확인(참고): movesx/movel/movec 시그니처 실측 확인 완료
+- 시연 품질 기준: 유효 pose FPS >= 15, tracking valid >= 70%,
+  위치 점프 <= 150mm. 미달 시 DEMONSTRATION_INVALID로 Skill 생성 안 함.

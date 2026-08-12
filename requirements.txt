@@ -1,0 +1,56 @@
+# Ditto — Python 의존성
+#
+#   pip install -r requirements.txt
+#
+# 버전은 개발 환경(Ubuntu 22.04 / Python 3.10 / ROS2 Humble)에서 실제로
+# 동작을 확인한 값입니다.
+#
+# [pip으로 설치하지 않는 것들]
+#   rclpy, sensor_msgs, std_srvs, ament_index_python
+#       -> ROS2 Humble 설치에 포함. source /opt/ros/humble/setup.bash
+#   DSR_ROBOT2, DR_init, DR_common2
+#       -> 두산로보틱스 doosan-robot2 패키지. cobot_ws 를 빌드한 뒤
+#          source ~/cobot_ws/install/setup.bash
+#   pyrealsense2
+#       -> Intel RealSense SDK(librealsense2)의 Python 바인딩.
+#          apt 로 설치하는 경우 pip 설치가 불필요할 수 있습니다.
+
+# --- 수치 계산 ---
+numpy==1.26.4
+scipy==1.15.3
+matplotlib==3.10.9
+
+# --- 비전 ---
+# opencv-contrib-python 만 설치하세요. opencv-python 과 함께 깔면 cv2 가
+# 두 번 등록되어 matplotlib 의 Axes3D import 경고 등 충돌이 납니다.
+opencv-contrib-python==4.11.0.86
+pillow==12.3.0
+mediapipe==0.10.21
+pyrealsense2==2.58.3.10794
+
+# --- 검출 / 세그멘테이션 (GroundingDINO + MobileSAM) ---
+# torch 는 CUDA 빌드입니다. GPU 환경에 맞는 인덱스를 쓰세요:
+#   pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
+torch==2.6.0
+transformers==4.41.2
+ultralytics==8.4.115
+
+# --- LLM (의도 분류 / 스킬 코드 생성) ---
+openai==1.98.0
+langchain==0.3.27
+langchain-openai==0.3.28
+python-dotenv==1.2.2
+
+# --- 음성 (웨이크워드 + STT) ---
+openwakeword==0.6.0
+PyAudio==0.2.14
+sounddevice==0.5.5
+
+# --- 웹 UI 백엔드 ---
+fastapi==0.141.1
+uvicorn==0.52.1
+pydantic==2.13.4
+
+# --- 그리퍼 (OnRobot RG2, Modbus TCP) ---
+# 3.x 는 API가 바뀌어 onrobot.py 가 동작하지 않습니다. 2.5.3 을 고정하세요.
+pymodbus==2.5.3

@@ -1,0 +1,41 @@
+# --- 비밀값 (최우선) ---
+# .env 에는 OPENAI_API_KEY 가 들어갑니다. 커밋되면 colcon 빌드 로그
+# (log/build_*/events.log)에도 환경변수 덤프로 함께 남아서 지우기 까다롭습니다.
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# --- ROS2 / colcon 빌드 산출물 ---
+build/
+install/
+log/
+*.colcon_install_layout
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# --- 런타임 상태 (프로세스가 매 프레임 덮어쓰는 파일들) ---
+# status.json / frame.jpg 는 UI가 폴링하는 임시 산출물이라 이력이 무의미합니다.
+.runtime/
+
+# --- 에디터 / OS ---
+.vscode/
+.idea/
+.claude/
+.DS_Store
+*.swp
+
+# --- 대용량 모델 가중치 ---
+# mobile_sam.pt(39MB)는 제출본에 포함해 두었습니다. GitHub 등으로 옮길 때는
+# 아래 주석을 풀어 제외하고 README의 내려받기 안내를 따르세요.
+# *.pt
+# *.tflite

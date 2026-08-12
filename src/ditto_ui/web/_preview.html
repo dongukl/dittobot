@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DITTO · 컴포넌트 미리보기</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/shell.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body style="padding:40px">
+  <!--
+    개발용 미리보기. 백엔드/로봇 없이 컴포넌트 모양만 확인하는 페이지다.
+    앱 라우터에 연결돼 있지 않으므로 지워도 UI는 영향받지 않는다.
+    http://127.0.0.1:8010/_preview.html
+  -->
+  <div style="max-width:1120px;margin:0 auto">
+    <h1 class="screen-title" style="margin-bottom:6px">컴포넌트 미리보기</h1>
+    <p class="screen-sub" style="margin-top:0">
+      누끼를 따서 투명하게 만든 메타몽 애니메이션이 대기 상태에서 반복 재생된다.
+    </p>
+
+    <h2 style="font-size:16px;margin:32px 0 12px">Ditto 블롭 — 진행률을 모르는 대기</h2>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)">
+      <section class="card">
+        <div class="card-head">
+          <h3 class="card-title">④ 재현 Replay</h3>
+          <span class="card-note">파이프라인 실행 중</span>
+        </div>
+        <div id="slot-busy"></div>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h3 class="card-title">① 녹화 Record</h3>
+          <span class="card-note">frame-box 안 (작은 변형)</span>
+        </div>
+        <div class="frame-box" id="slot-frame"></div>
+      </section>
+    </div>
+
+    <h2 style="font-size:16px;margin:32px 0 12px">Phase 스테퍼 — 실행 커서</h2>
+    <section class="card" id="slot-phases"></section>
+
+    <h2 style="font-size:16px;margin:32px 0 12px">팔레트</h2>
+    <section class="card">
+      <div id="slot-palette" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px"></div>
+    </section>
+  </div>
+
+  <script type="module">
+    import { blob, h } from './js/dom.js';
+    import { PHASES, PHASE_KO } from './js/phases.js';
+
+    document.getElementById('slot-busy').appendChild(blob('재현 Replay 학습 중', '최대 5분'));
+    document.getElementById('slot-frame').appendChild(blob('시연을 지켜보는 중', '도구를 잡으면 기록이 시작됩니다'));
+
+    // 스테퍼를 2초마다 한 칸씩 밀고, 칸 사이마다 MOVING(맥박)을 끼워 실제 흐름을 재현한다
+    const track = h('div.phases');
+    const label = h('div.card-note', { style: { marginTop: '14px' } });
+    document.getElementById('slot-phases').append(track, label);
+
+    let cursor = 0, moving = false;
+    function drawTrack() {
+      track.replaceChildren(...PHASES.map((p, i) => h(
+        'div.phase'
+        + (i < cursor ? '.done' : '')
+        + (i === cursor ? '.current' : '')
+        + (i === cursor && moving ? '.is-moving' : ''),
+        h('i.bulb'), h('span', PHASE_KO[p]))));
+      label.textContent = moving
+        ? `MOVING — 직전 마일스톤(${PHASES[cursor]})에 커서를 유지한다`
+        : `${PHASES[cursor]} — ${PHASE_KO[PHASES[cursor]]}`;
+    }
+    drawTrack();
+    setInterval(() => {
+      if (!moving && cursor < PHASES.length - 1) { moving = true; }
+      else if (moving) { moving = false; cursor += 1; }
+      else { cursor = 0; }
+      drawTrack();
+    }, 1800);
+
+    const TOKENS = [
+      ['--bg', '배경'], ['--panel-sub', '보조 면'], ['--primary', '라일락 (실행 계열)'],
+      ['--pink', '핑크 (학습 계열)'], ['--pink-mid', '핑크 중간'], ['--ink', '먹'],
+      ['--teal', 'RUN (채도 유지)'], ['--danger', 'STOP (채도 유지)'], ['--amber', '경고'],
+    ];
+    document.getElementById('slot-palette').append(...TOKENS.map(([name, ko]) => h('div',
+      h('div', { style: { height: '56px', borderRadius: 'var(--r-sm)', background: `var(${name})`,
+                          boxShadow: 'inset 0 0 0 1px rgba(0,0,0,.06)' } }),
+      h('div', { style: { fontSize: '12.5px', fontWeight: '700', marginTop: '7px' } }, ko),
+      h('div.card-note', { style: { fontFamily: 'var(--mono)', fontSize: '11px' } }, name))));
+  </script>
+</body>
+</html>
