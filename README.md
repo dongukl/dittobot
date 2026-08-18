@@ -14,7 +14,66 @@
 
 ---
 
-## 1. 무엇이 들어 있나
+## 1. 담당 역할 — 비전 파이프라인 & LLM 스킬 생성
+
+### 1-1. 비전: 모델 4개를 엮어 도구 3D 좌표 추적
+
+손이 도구를 쥐는 순간의 시야 가림(occlusion) 때문에 "매 프레임 재검출" 방식은
+쓸 수 없었습니다. 그래서 **검출은 파지 직전 1회만, 이후는 추적**하는 구조로
+설계하고, 4개의 서로 다른 모델을 파이프라인 단계별로 배치했습니다.
+
+| 단계 | 모델 | 역할 | 파일 |
+|---|---|---|---|
+| 1. 파지 판정 | **MediaPipe Hands** | 손 랜드마크(21점)에서 엄지-검지 3D 거리(pinch distance)를 계산해 "쥠/놓음" 판정 | `hand_pinch.py` |
+| 2. 도구 검출(1회) | **GroundingDINO** | 텍스트 프롬프트("hammer" 등)만으로 bbox 검출 — open-vocabulary라 새 도구도 학습 없이 인식 | `tool_detector.py` |
+| 3. 마스크 생성(1회) | **MobileSAM** | GroundingDINO bbox를 프롬프트로 도구 실루엣 마스크 생성 | `tool_detector.py` |
+| 4. 좌표 추적(연속) | **CoTracker3 online** (`facebookresearch/co-tracker`) | 마스크/박스 내부에서 keypoint 24개를 샘플링해 추적 시작 후, 이후 프레임은 재검출 없이 keypoint 2D 위치·visibility만 갱신 | `keypoint_tracker.py` |
+| 5. 3D화 | RealSense depth + 직접 구현 | keypoint 2D + depth → 카메라 좌표 XYZ, RANSAC+Kabsch(SVD)로 rigid transform 추정 → 도구 6DoF pose | `pose_estimation.py` |
+
+**직접 설계·해결한 문제들**
+
+- **CoTracker online API의 프레임 손실 문제** — 기존 방식대로 슬라이딩 윈도우
+  마지막 프레임만 쓰면 30fps 카메라에서 유효 pose가 초당 2~3.75Hz로 떨어져,
+  망치질의 "내려치는" 구간처럼 0.2초 안에 끝나는 동작이 아예 기록되지 않는
+  문제를 발견했습니다. `update_groups_dense()`를 직접 구현해 트리거마다 새로
+  확정된 프레임 전부(step 프레임분)를 frame_index와 함께 받아오도록 바꿔,
+  유효 pose FPS를 카메라 FPS 수준까지 올렸습니다.
+- **CoTrackerOnlinePredictor 초기화 순서 버그** — 첫 호출(`is_first_step=True`)에서
+  바로 이어 일반 호출을 하면 내부 윈도우 크기와 청크 크기가 어긋나
+  `expanded size` shape 오류가 나고 이후 모든 추적이 죽는 문제를 실기에서
+  재현·확인하고, 공식 데모와 동일한 2단계 트리거 순서로 고정했습니다.
+- **도구 앞/뒤 판정** — PCA 주축(마스크든 keypoint든)은 180도 주기라 망치
+  머리가 어느 방향인지 알 수 없다는 한계를 파악하고, SAM 마스크의 두께
+  비대칭(머리 쪽이 손잡이보다 두꺼움)과 무게중심 쏠림(extent_ratio) 두 가지
+  독립적 단서로 교차 검증해 head 방향을 확정하는 로직을 `tool_detector.py`에
+  작성했습니다.
+- **Depth 노이즈 대응** — keypoint 하나의 depth를 그대로 쓰지 않고, 주변
+  패치의 median + MAD(median absolute deviation) 기반 이상치 제거를 거쳐
+  읽고, 그래도 튀는 프레임은 rigid transform fit RMSE로 걸러 invalid 처리하는
+  2중 방어를 `pose_estimation.py`에 넣었습니다.
+
+### 1-2. LLM 기반 스킬 코드 생성
+
+`generate_skill_code.py`에서 1단계 세그멘테이션 결과(segments.json)를
+GPT(gpt-4o, LangChain `ChatOpenAI`)에 보내 로봇 실행 코드를 생성하는 단계를
+설계·구현했습니다.
+
+- **좌표는 LLM이 만들지 않는다** — 프롬프트에는 좌표를 아예 넣지 않고, GPT가
+  결정하는 건 `move_type`(movel/movec 중 어느 쪽이 더 맞는지)·속도/가속도·
+  blend_radius·판단 근거뿐입니다. 실제 x, y, z, yaw는 전부 비전 파이프라인이
+  실측한 값을 그대로 사용해, LLM이 좌표를 지어낼 여지를 구조적으로 차단했습니다.
+- **출력 검증 + 안전한 폴백** — GPT 응답을 JSON 스키마로 검증하고, 파싱
+  실패나 세그먼트 누락 시 해당 구간은 안전한 기본값(movel, 기본 vel/acc,
+  blend 없음)으로 자동 대체하도록 만들어, LLM 출력을 맹신하지 않는 구조로
+  설계했습니다.
+- **생성 코드는 항상 사람 검토 후 병합** — GPT가 만든 move plan + 실측 좌표를
+  합쳐 Python 함수 코드를 생성하지만, 자동 실행은 하지 않고
+  `verify_trajectory.py` 류 검증을 거쳐 사람이 `robot_replay.py`에 수동
+  병합하는 것을 전제로 설계했습니다.
+
+---
+
+## 2. 무엇이 들어 있나
 
 | 패키지 | 역할 |
 |---|---|
@@ -37,7 +96,7 @@
 
 ---
 
-## 2. 실행 환경
+## 3. 실행 환경
 
 | 항목 | 버전 |
 |---|---|
@@ -50,7 +109,7 @@
 
 ---
 
-## 3. 설치
+## 4. 설치
 
 ### 3-1. 사전 준비
 
@@ -92,7 +151,7 @@ source install/setup.bash
 
 ---
 
-## 4. 사용법
+## 5. 사용법
 
 전체 명령어는 [`실행명령어.txt`](실행명령어.txt)에 순서대로 정리되어 있습니다.
 아래는 요약입니다.
@@ -143,7 +202,7 @@ A~B 파이프라인 전체를 터미널 없이 조작할 수 있습니다.
 
 ---
 
-## 5. 모션 튜닝 (UI에서 실시간 조정)
+## 6. 모션 튜닝 (UI에서 실시간 조정)
 
 속도·파지 깊이·pinch 임계 같은 값은 도구나 테이블 높이가 바뀔 때마다 다시
 맞춰야 합니다. 예전에는 소스 상수를 고치고 재빌드해야 했지만, 지금은
@@ -166,7 +225,7 @@ A~B 파이프라인 전체를 터미널 없이 조작할 수 있습니다.
 
 ---
 
-## 6. 디렉터리 구조
+## 7. 디렉터리 구조
 
 ```
 운칠기삼_협동2/
@@ -201,7 +260,7 @@ A~B 파이프라인 전체를 터미널 없이 조작할 수 있습니다.
 
 ---
 
-## 7. 참고 사항
+## 8. 참고 사항
 
 - `task_executor_v2.py` + `hand_follow_v2.py`는 손 추종 방식을 `servol` 스트리밍으로
   바꿔 본 **실험 버전**입니다. 본선 경로는 `task_executor.py`이며, 두 파일 상단에
@@ -211,62 +270,3 @@ A~B 파이프라인 전체를 터미널 없이 조작할 수 있습니다.
   2초 정지 판정을 씁니다.
 - `loosening`(반시계 풀기) task는 코드 경로가 준비되어 있으나 canonical 스킬이
   아직 녹화되지 않았습니다.
-
----
-
-## 8. 담당 역할 — 비전 파이프라인 & LLM 스킬 생성
-
-### 8-1. 비전: 모델 4개를 엮어 도구 3D 좌표 추적
-
-손이 도구를 쥐는 순간의 시야 가림(occlusion) 때문에 "매 프레임 재검출" 방식은
-쓸 수 없었습니다. 그래서 **검출은 파지 직전 1회만, 이후는 추적**하는 구조로
-설계하고, 4개의 서로 다른 모델을 파이프라인 단계별로 배치했습니다.
-
-| 단계 | 모델 | 역할 | 파일 |
-|---|---|---|---|
-| 1. 파지 판정 | **MediaPipe Hands** | 손 랜드마크(21점)에서 엄지-검지 3D 거리(pinch distance)를 계산해 "쥠/놓음" 판정 | `hand_pinch.py` |
-| 2. 도구 검출(1회) | **GroundingDINO** | 텍스트 프롬프트("hammer" 등)만으로 bbox 검출 — open-vocabulary라 새 도구도 학습 없이 인식 | `tool_detector.py` |
-| 3. 마스크 생성(1회) | **MobileSAM** | GroundingDINO bbox를 프롬프트로 도구 실루엣 마스크 생성 | `tool_detector.py` |
-| 4. 좌표 추적(연속) | **CoTracker3 online** (`facebookresearch/co-tracker`) | 마스크/박스 내부에서 keypoint 24개를 샘플링해 추적 시작 후, 이후 프레임은 재검출 없이 keypoint 2D 위치·visibility만 갱신 | `keypoint_tracker.py` |
-| 5. 3D화 | RealSense depth + 직접 구현 | keypoint 2D + depth → 카메라 좌표 XYZ, RANSAC+Kabsch(SVD)로 rigid transform 추정 → 도구 6DoF pose | `pose_estimation.py` |
-
-**직접 설계·해결한 문제들**
-
-- **CoTracker online API의 프레임 손실 문제** — 기존 방식대로 슬라이딩 윈도우
-  마지막 프레임만 쓰면 30fps 카메라에서 유효 pose가 초당 2~3.75Hz로 떨어져,
-  망치질의 "내려치는" 구간처럼 0.2초 안에 끝나는 동작이 아예 기록되지 않는
-  문제를 발견했습니다. `update_groups_dense()`를 직접 구현해 트리거마다 새로
-  확정된 프레임 전부(step 프레임분)를 frame_index와 함께 받아오도록 바꿔,
-  유효 pose FPS를 카메라 FPS 수준까지 올렸습니다.
-- **CoTrackerOnlinePredictor 초기화 순서 버그** — 첫 호출(`is_first_step=True`)에서
-  바로 이어 일반 호출을 하면 내부 윈도우 크기와 청크 크기가 어긋나
-  `expanded size` shape 오류가 나고 이후 모든 추적이 죽는 문제를 실기에서
-  재현·확인하고, 공식 데모와 동일한 2단계 트리거 순서로 고정했습니다.
-- **도구 앞/뒤 판정** — PCA 주축(마스크든 keypoint든)은 180도 주기라 망치
-  머리가 어느 방향인지 알 수 없다는 한계를 파악하고, SAM 마스크의 두께
-  비대칭(머리 쪽이 손잡이보다 두꺼움)과 무게중심 쏠림(extent_ratio) 두 가지
-  독립적 단서로 교차 검증해 head 방향을 확정하는 로직을 `tool_detector.py`에
-  작성했습니다.
-- **Depth 노이즈 대응** — keypoint 하나의 depth를 그대로 쓰지 않고, 주변
-  패치의 median + MAD(median absolute deviation) 기반 이상치 제거를 거쳐
-  읽고, 그래도 튀는 프레임은 rigid transform fit RMSE로 걸러 invalid 처리하는
-  2중 방어를 `pose_estimation.py`에 넣었습니다.
-
-### 8-2. LLM 기반 스킬 코드 생성
-
-`generate_skill_code.py`에서 1단계 세그멘테이션 결과(segments.json)를
-GPT(gpt-4o, LangChain `ChatOpenAI`)에 보내 로봇 실행 코드를 생성하는 단계를
-설계·구현했습니다.
-
-- **좌표는 LLM이 만들지 않는다** — 프롬프트에는 좌표를 아예 넣지 않고, GPT가
-  결정하는 건 `move_type`(movel/movec 중 어느 쪽이 더 맞는지)·속도/가속도·
-  blend_radius·판단 근거뿐입니다. 실제 x, y, z, yaw는 전부 비전 파이프라인이
-  실측한 값을 그대로 사용해, LLM이 좌표를 지어낼 여지를 구조적으로 차단했습니다.
-- **출력 검증 + 안전한 폴백** — GPT 응답을 JSON 스키마로 검증하고, 파싱
-  실패나 세그먼트 누락 시 해당 구간은 안전한 기본값(movel, 기본 vel/acc,
-  blend 없음)으로 자동 대체하도록 만들어, LLM 출력을 맹신하지 않는 구조로
-  설계했습니다.
-- **생성 코드는 항상 사람 검토 후 병합** — GPT가 만든 move plan + 실측 좌표를
-  합쳐 Python 함수 코드를 생성하지만, 자동 실행은 하지 않고
-  `verify_trajectory.py` 류 검증을 거쳐 사람이 `robot_replay.py`에 수동
-  병합하는 것을 전제로 설계했습니다.
